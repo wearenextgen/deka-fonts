@@ -46,7 +46,7 @@ bash sources/build.sh
 
 The standard build regenerates the UFOs from the Python drawings, replacing existing UFO edits. To compile changes made directly to the UFOs, use `bash sources/build.sh --from-ufo`. The output goes to [fonts](fonts).
 
-The compile step builds additional accented forms from each font’s own drawings and refines the TrueType curves. Keep the three Python modules for these changes alongside the UFOs. [Web coverage notes](documentation/web-coverage.md) list the differences between the full web fonts and estimated Google Fonts subsets.
+The compile step builds additional accented forms from each font’s own drawings and refines the TrueType curves. Keep the Python modules alongside the UFOs. Release 1.123 refines the joins, counter shapes and accent spacing across the collection. See [the review notes](documentation/review-1.123.md). [Web coverage notes](documentation/web-coverage.md) list the differences between the full web fonts and estimated Google Fonts subsets.
 
 ## Feedback and licensing
 

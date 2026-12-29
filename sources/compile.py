@@ -5,6 +5,7 @@ from fontTools.otlLib.builder import buildStatTable
 from fontTools.ttLib.tables._g_l_y_f import GlyphCoordinates, flagOnCurve
 from fontTools.ttLib.removeOverlaps import removeOverlaps
 from array import array
+import soft123, bold123, serif123, spacing123
 import accents122, languages122, outline122
 
 def clean_rounding(font):
@@ -61,6 +62,8 @@ for p in sorted(Path('sources').glob('*.ufo')):
  accents122.refine(f)
  languages122.refine(f)
  outline122.refine(f)
+ for module in (soft123, bold123, serif123, spacing123):
+  module.refine(f)
  f.save(dest)
  web=Path('fonts/woff2')/family;web.mkdir(exist_ok=True,parents=True)
  f.flavor='woff2';f.save(web/(p.stem+'.woff2'))

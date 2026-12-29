@@ -1,0 +1,190 @@
+"""Optical terminal and serif corrections for the four display cuts.
+
+All coordinates are TrueType design units, after the common contour pass.
+Retain advance widths except to accommodate full-width dotless stems.
+"""
+import unicodedata
+from fontTools.svgLib.path import parse_path
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.pens.transformPen import TransformPen
+
+fix={
+ 4:{
+ 'I':'M37 703Q157 682 278 703V627H219V76H278V0Q157 21 37 0V76H96V627H37Z',
+ 'l':'M37 703Q157 682 277 703V627H219V76H313V0Q175 21 37 0V76H96V627H37Z',
+ 'n':'M29 0V76H88V399H29V475Q102 467 199 475V443Q235 504 311 504Q454 504 454 290V76H513V0Q416 16 293 0V76H331V290Q331 415 281 415Q211 415 211 235V76H249V0Q139 16 29 0Z',
+ 'd':'M222 527Q262 527 291 505V628H233V703Q353 682 473 703V628H414V76H473V0Q377 13 300 0V40Q266 0 222 0Q133 0 81 74Q29 148 29 264Q29 381 81 454Q133 527 222 527Z M222 441Q197 441 175 391Q152 339 152 264Q152 188 175 137Q197 86 222 86Q247 86 269 137Q291 188 291 264Q291 339 269 391Q247 441 222 441Z',
+ },
+ 10:{'l':'M27 703H172V174Q172 87 186 2Q107 -7 66 40Q27 85 27 162Z'},
+ 3:{'l':'M202 694L378 666L216 149Q199 94 228 18Q118 7 64 57Q17 101 40 177Z'},
+ 9:{
+ 'ι':'M44 505H133V139Q133 76 176 78V3Q112 -8 75 29Q44 60 44 139Z',
+ 'τ':'M36 429V505H255V429H190V142Q190 75 226 76V2Q101 -12 101 142V429Z',
+ 'α':'M192 505Q243 505 284 452L291 474L374 452Q345 383 345 253Q345 122 366 85L349 9Q315 12 287 48Q248 0 192 0Q123 0 80 70Q36 142 36 253Q36 363 80 435Q123 505 192 505Z M192 432Q167 432 146 378Q125 326 125 253Q125 180 146 127Q167 73 192 73Q218 73 239 127Q260 180 260 253Q260 326 239 378Q218 432 192 432Z'
+ }}
+fix[4]['Ι']=fix[4]['I']
+# Draw each foot independently of the adjacent downstroke. Preserve the
+# shallow concavity of the slabs but give the counters a continuous curve.
+fix[4].update({
+ 'b':'M29 703Q149 682 269 703V628H211V505Q240 527 280 527Q369 527 421 454Q473 381 473 264Q473 148 421 74Q369 0 280 0Q224 0 202 40V0Q125 13 29 0V76H88V628H29Z M280 441Q255 441 233 391Q211 339 211 264Q211 188 233 137Q255 86 280 86Q305 86 327 137Q350 188 350 264Q350 339 327 391Q305 441 280 441Z',
+ 'p':'M29 472Q119 458 202 472V430Q234 505 280 505Q368 505 421 429Q473 354 473 227Q473 100 421 25Q368 -51 280 -51Q239 -51 211 -28V-189H88V393H29Z M280 414Q255 414 233 361Q211 307 211 227Q211 147 233 93Q255 40 280 40Q305 40 327 93Q350 147 350 227Q350 307 327 361Q305 414 280 414Z',
+ 'f':'M29 0V76H88V519Q88 703 254 703Q340 703 395 667V591H291V617Q211 632 211 519V478H265V391H211V76H270V0Q150 21 29 0Z',
+ 'h':'M29 0V78H88V625H29V703Q150 682 270 703V625H211V464Q252 519 312 519Q454 519 454 298V78H513V0Q404 16 293 0V78H331V298Q331 429 281 429Q211 429 211 241V78H249V0Q139 16 29 0Z',
+ 'm':'M29 0V76H88V397H29V473Q114 460 195 473V434Q228 505 274 505Q339 505 365 453Q401 505 467 505Q622 505 622 304V76H681V0Q591 16 478 0V76H499V304Q499 413 466 413Q416 413 416 256V76H437V0Q355 16 273 0V76H294V304Q294 413 260 413Q211 413 211 245V76H232V0Q136 16 29 0Z',
+ 'r':'M29 0V77H88V405H29V483Q117 470 199 483V429Q259 505 336 505H423V386H335V410Q211 410 211 215V77H270V0Q150 21 29 0Z',
+ 'u':'M29 505Q138 489 249 505V428H211V209Q211 89 260 89Q331 89 331 258V428H293V505Q404 489 513 505V428H454V77H513V0Q428 14 343 0V61Q319 0 237 0Q88 0 88 209V428H29Z',
+ 'μ':'M184 -189H79V421H29V505Q131 482 234 505V421H184V260Q184 38 257 38Q325 38 325 248V421H275V505Q377 482 479 505V421H429V66H530V-18Q428 -1 338 -18V10Q305 -45 251 -45Q214 -45 184 -20Z',
+ 'π':'M64 505H488V408H429V76H531V0Q411 21 294 0V76H307V408H247Q251 210 226 76H264V0Q149 21 29 0V76H102Q129 204 125 408H64Z',
+ 'κ':'M29 502Q144 480 252 502V422H211V361L300 422V502Q398 486 510 502V422H412L310 306L444 81H532V0Q421 17 310 0V81L230 215L211 194V81H270V0Q150 22 29 0V81H88V422H29Z',
+ 'y':'M29 485 149 505 223 254 299 505 419 485 263 -27Q211 -189 113 -189Q70 -189 32 -163L94 -88Q117 -101 143 -7L159 45Z',
+ 'T':'M29 607V703H378V607H265V77H324V0Q204 21 83 0V77H142V607Z',
+ '1':'M196 523L168 494L80 556L205 703L318 680V89H384V0H137V89H196Z',
+ 'ų':'M29 505Q138 489 249 505V428H211V209Q211 89 260 89Q331 89 331 258V428H293V505Q404 489 513 505V428H454V77H513V0L449 4Q381 -90 401 -109Q417 -121 459 -110V-165Q335 -190 335 -105Q335 -47 387 4L343 0V61Q319 0 237 0Q88 0 88 209V428H29Z',
+ 'Į':'M29 703Q149 682 270 703V627H211V76H270V0H220Q175 -55 175 -89Q175 -118 232 -105L241 -162Q118 -186 118 -107Q118 -49 158 6Q98 10 29 0V76H88V627H29Z',
+})
+fix[4]['Τ']=fix[4]['T']
+fix[3].update({
+ 'η':'M222 201L219 -18H39L43 294Q43 431 24 495Q113 516 177 469Q241 514 337 514Q467 514 544 426Q613 354 612 251L606 -205L426 -203L432 252Q432 377 333 377Q281 377 248 319Q222 270 222 201Z',
+ 'π':'M643 391L571 154Q554 99 585 20Q471 6 411 61Q368 103 395 177L460 391H350Q286 154 177 40L24 101Q112 194 169 398V508H697V391Z',
+ 'τ':'M24 409V527H438V409H311L266 158Q259 116 293 126L308 9Q193 3 130 51Q74 94 88 171L130 409Z',
+})
+fix[9].update({
+ 'η':'M36 485Q89 508 123 466Q159 505 201 505Q269 505 313 435Q351 371 351 269V-189H262V269Q262 425 206 425Q145 425 145 219V-1H56V314Q56 427 36 485Z',
+ 'π':'M54 428V505H333V428H310V142Q310 83 339 80V4Q221 -15 221 142V428H155Q161 152 123 23L36 42Q72 162 66 428Z',
+ 'l':'M44 703H133V131Q133 78 159 75V3Q44 -12 44 131Z',
+ 't':'M36 626H127V512H179V432H127V161Q127 65 167 89L214 22Q177 1 145 0Q36 -3 36 161Z',
+ 'j':'M100 452H189V-29Q189 -189 89 -189Q62 -189 36 -178L67 -112Q100 -124 100 -29Z M189 632H100V703H189Z',
+ 'y':'M36 487 123 505 193 222 266 505 353 487 220 -30Q176 -189 100 -189Q67 -189 37 -165L82 -101Q109 -118 133 -12L147 41Z',
+})
+fix[10].update({
+ 'j':'M80 474H225V36Q225 -145 82 -145Q53 -145 19 -135L52 0Q80 -4 80 36Z M225 638H80V703H225Z',
+ 'μ':'M142 -145H19V547H142V319Q142 122 217 122Q283 122 283 306V547H406V146Q406 43 391 -18Q349 -15 322 20Q265 -28 208 -28Q174 -25 142 -4Z',
+ 'y':'M19 496 156 546 231 326 309 547 445 495 278 22Q226 -145 112 -145Q74 -145 35 -123L94 5Q123 0 153 105Z'
+})
+
+# Surgically correct joins without changing the rest of the original path.
+edits={
+4:{
+ 'B':[('M29 15V92H79','M29 0V75H79'),('H132V26Q81 26 29 15','H29'),('H184V92H234V75','H184V75')],
+ 'Β':[('M91 43H29','M91 0L29 43'),('235 0H91Z','235 0Z')],
+ 'J':[('H355V660H367','H367')],
+ 'K':[('L338 622H334V702Q364 697 395 694L402 703L426 692Q500 689 575 702','L320 602V702Q447 680 575 702'),('Q508 15 423 9L415 7L414 8Q383 6 352 0','Q472 22 352 0')],
+ 'k':[('L276 412H275V490Q306 484 336 482L344 491L369 480Q442 477 516 490','L270 405V490Q393 472 516 490'),('Q463 14 384 10L366 3L363 8Q332 5 301 0V78H318','Q430 18 318 0V78')],
+ 'E':[('V325H182L172 318','V325H172'),('V318L29 331L49 344','')],
+ 'L':[('V355L231 341L211 328',''),('V328L68 341L88 355','')],
+ 'F':[('H226L211 306','H211'),('V306L68 319L88 332','')],
+ 'Γ':[('V306L68 319L88 332',''),('V332L231 319L211 306','')],
+ 'R':[('Q508 14 428 9L412 4L410 8Q379 5 348 0','Q469 21 348 0')],
+ 'X':[('Q115 687 201 694L207 696V695Q238 697 269 703','Q149 681 269 703'),('Q376 697 407 695V696L413 694Q499 687 585 703','Q465 681 585 703'),('Q499 16 413 9L407 7V8Q376 6 345 0','Q465 22 345 0'),('Q238 6 207 8V7L201 9Q115 16 29 0','Q149 22 29 0')],
+ 'Y':[('Q114 688 198 694L207 696V695Q238 697 269 703','Q149 681 269 703'),('Q376 697 407 695V696L416 694Q500 688 585 703','Q465 681 585 703')],
+ 'ł':[('V131Q299 112 301 99H427V23Q369 33 311 34L322 3Q285 -4 253 5Q229 12 212 27Q199 25 187 23V65Q176 92 176 131','V76H393V0Q255 21 117 0V76H176')],
+ 'Ħ':[('H367L364 275L362 278H285','H285')],
+ 'Ę':[('V325H182L172 318','V325H172'),('V318L29 331L49 344','')],
+},
+3:{
+ 'B':[('M88 61 24 71','M88 14 24 71'),('321 14H88Z','321 14Z')],
+ 'Β':[('M112 72 24 85','M112 9 24 85'),('345 9H112Z','345 9Z')],
+ 'J':[('H613V663L624 662','H633')],
+ 'δ':[('Q400 389 378 399L374 398Q373 400 370 403Q347 412 317 412','Q382 412 317 412')],
+ 'Ʒ':[('Q587 184 595 192Q595 193 595 193','Q590 186 595 193')],
+ 'ł':[('Q306 135 307 128V127L306 128Q305 131 301 135L298 138L322 18','Q293 94 322 18')],
+},
+10:{
+ 't':[('L318 526Q347 525 353 525Q356 524 356 524','H356')],
+ 'ŧ':[('L318 526Q347 525 353 525Q356 524 356 524','H356')],
+ 'ł':[('V162Q267 149 268 142Q267 143 266 144Q262 148 258 150L280 2','V174Q267 87 280 2'),('M268 142Q269 141 269 140L268 141Q268 141 268 142Z','')],
+},
+9:{
+ 'B':[('M74 33H36','M74 0L36 33'),('197 0H74Z','197 0Z')],
+ 'Β':[('M81 38H36','M81 0L36 38'),('204 0H81Z','204 0Z')],
+ 'λ':[('Q118 621 111 626Q112 626 113 625','Q121 620 116 625')],
+ 'ł':[('Q213 108 216 93Q219 82 222 76Q221 77 219 78H217L239 3','Q213 78 239 75V3')],
+ 'Ŋ':[('V37Q408 37 408 36V1','V1')],
+ 'ξ':[('M120 634V703','M126 634V703')],
+ 'δ':[('Q227 414 219 425L213 424Q211 430 207 439Q196 447 186 447','Q213 447 186 447')],
+ 'μ':[('Q321 70 328 55Q331 50 334 49L319 -23','Q321 30 314 -23')],
+ 'ð':[('Q227 414 219 425L213 424Q211 430 207 439Q197 447 186 447','Q213 447 186 447'),('M150 506Q155 508 160 509Q158 510 157 512Z','')],
+}}
+for greek,latin in zip('ΚΕΧΥ','KEXY'):
+ edits[4][greek]=edits[4][latin]
+
+def _shift(cmd,dx):
+ if not dx:return cmd
+ pen=SVGPathPen(None)
+ parse_path(cmd,TransformPen(pen,(1,0,0,1,dx,0)))
+ return pen.getCommands()
+
+def refine(font):
+ key={'Outpost Pindos':4,'Matinee Kefi':3,'Stili Press':10,'Tram Glyfada':9}.get(font['name'].getDebugName(1))
+ if key is None:return
+ cmap=font.getBestCmap()
+ table=font['glyf']
+ metrics=font['hmtx']
+ def name(c):return cmap[ord(c)] if len(c)==1 else c
+ def read(c):
+  p=SVGPathPen(None)
+  table[name(c)].draw(p,table)
+  return p.getCommands()
+ def put(c,cmd,width=None):
+  pen=TTGlyphPen(None)
+  parse_path(cmd,pen)
+  n=name(c)
+  g=table[n]=pen.glyph()
+  g.recalcBounds(table)
+  metrics[n]=(width or metrics[n][0],g.xMin)
+ changes=fix[key].copy()
+ for c,changeset in edits[key].items():
+  cmd=read(c)
+  for before,after in changeset:
+   cmd=cmd.replace(before,after)
+  changes[c]=cmd
+ # Clone base outlines into flattened accented forms with their original offsets.
+ # Components keep referencing the repaired outline automatically.
+ for cp,gn in cmap.items():
+  c=chr(cp)
+  base=unicodedata.normalize('NFD',c)[0]
+  if base==c or base not in changes or c in changes or table[gn].isComposite():continue
+  old=table[gn];src=table[name(base)]
+  if old.numberOfContours>src.numberOfContours and old.coordinates[0][1]==src.coordinates[0][1]:
+   dx=old.coordinates[0][0]-src.coordinates[0][0]
+   marks=read(c).split('Z',src.numberOfContours)[-1]
+   changes[c]=_shift(changes[base],dx)+marks
+ for c,cmd in changes.items():put(c,cmd)
+ # Recalculate composite bearings if source sidebearings have moved.
+ changed_names={name(c) for c in changes}
+ for n in font.getGlyphOrder():
+  glyph=table[n]
+  if glyph.isComposite() and any(m.glyphName in changed_names for m in glyph.components):
+   glyph.recalcBounds(table)
+   metrics[n]=(metrics[n][0],glyph.xMin)
+ # Match the underlying dotless forms to the cut, retaining the accents.
+ iw=metrics[name('i')][0]
+ stem=read('i').split('Z')[0]+'Z'
+ tail=read('j').split('Z')[0]+'Z'
+ put('ı',stem,iw)
+ put('ȷ',tail,metrics[name('j')][0])
+ for c in 'ìíîïĩĭī':
+  n=name(c)
+  w=max(iw,metrics[n][0]); dx=(w-metrics[n][0])//2
+  if table[n].isComposite():
+   table[n].components[0].x=(w-iw)//2
+   table[n].recalcBounds(table)
+   metrics[n]=(w,table[n].xMin)
+  else:
+   put(c,_shift(stem,(w-iw)//2)+_shift(read(c).split('Z',1)[1],dx),w)
+ g=table[name('i')]
+ x,y,b=g.xMax,g.yMin,g.xMin
+ hook=f'M{b} {g.coordinates[0][1]}H{x}V{y}Q{x-57} -75 {x-47} -108Q{x-41} -126 {x} -111V-171Q{x-107} -199 {x-107} -116Q{x-107} -65 {x-62} {y}H{b}Z'
+ put('iogonek.dotless',hook,iw)
+ put('į',hook+read('i').split('Z',1)[1],iw)
+ # Update positioning for free combinations with these new stems.
+ for lookup in font['GPOS'].table.LookupList.Lookup:
+  if lookup.LookupType!=4:continue
+  for t in lookup.SubTable:
+   for n,r in zip(t.BaseCoverage.glyphs,t.BaseArray.BaseRecord):
+    if n not in [name(c) for c in 'ìíîïĩĭīıȷį']+['iogonek.dotless']:continue
+    for anchor in r.BaseAnchor:
+     if anchor:
+      anchor.XCoordinate=(table[n].xMin+table[n].xMax)//2
+      anchor.YCoordinate=table[n].yMax+48 if anchor.YCoordinate>0 else table[n].yMin-28

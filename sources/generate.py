@@ -293,10 +293,10 @@ def build(num,style):
  fb.setupHorizontalHeader(ascent=1040,descent=-320)
  ps=family.replace(' ','')+'-'+style
  bold=style=='Bold';islight=style=='Light';sn=style if not islight else 'Regular'
- fb.setupNameTable(dict(familyName=family+(' Light' if islight else ''),styleName=sn,typographicFamily=family,typographicSubfamily=style,fullName=family+' '+style,psName=ps,uniqueFontIdentifier='1.122;NGCS;'+ps,version='Version 1.122',manufacturer='Next Gen Creative Systems',designer='Next Gen Creative Systems',copyright=Path('OFL.txt').read_text().splitlines()[0],licenseDescription='This Font Software is licensed under the SIL Open Font License, Version 1.1.',licenseInfoURL='https://openfontlicense.org',vendorURL='https://wearenextgen.io/'))
+ fb.setupNameTable(dict(familyName=family+(' Light' if islight else ''),styleName=sn,typographicFamily=family,typographicSubfamily=style,fullName=family+' '+style,psName=ps,uniqueFontIdentifier='1.123;NGCS;'+ps,version='Version 1.123',manufacturer='Next Gen Creative Systems',designer='Next Gen Creative Systems',copyright=Path('OFL.txt').read_text().splitlines()[0],licenseDescription='This Font Software is licensed under the SIL Open Font License, Version 1.1.',licenseInfoURL='https://openfontlicense.org',vendorURL='https://wearenextgen.io/'))
  fb.setupOS2(sTypoAscender=1040,sTypoDescender=-320,sTypoLineGap=0,usWinAscent=1080,usWinDescent=340,sxHeight=505,sCapHeight=703,usWeightClass=700 if bold else 300 if islight else 400,fsSelection=128+(1 if italic else 32 if bold else 64),version=4,achVendID='NGCS')
  fb.font['head'].macStyle=(1 if bold else 0)+(2 if italic else 0)
- fb.font['head'].fontRevision=1.122;fb.setupPost(italicAngle=-11.31 if italic else 0);fb.setupMaxp()
+ fb.font['head'].fontRevision=1.123;fb.setupPost(italicAngle=-11.31 if italic else 0);fb.setupMaxp()
  ker=[]
  for a in 'ATVYWFOΓΑΔΤΥΦΛ':
   for b in 'ΑΟΥΔΛΤΙVAWYOTaoeουα':
@@ -327,7 +327,7 @@ def export(font,fea,family,style,ps):
  u.info.familyName=family
  u.info.styleName=style
  u.info.versionMajor=1
- u.info.versionMinor=122
+ u.info.versionMinor=123
  u.info.unitsPerEm=1000
  u.info.ascender=1040
  u.info.descender=-320
