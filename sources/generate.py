@@ -159,7 +159,7 @@ def letter(ch,d):
   if i==0:
    if top>670:top=806 if ch in U else 768
    elif top==505 or top==512:top=428 if ch not in 'οo' else 433
-   if ch=='φ':top=493
+   if ch in 'φψ':top=437
    if ch in 'ij':top=670
    if ch=='t':top=562
    if ch in 'αaρκ':z=fit(z,(c-a)*.91,e-b,a,b);c=a+(c-a)*.91
@@ -237,6 +237,7 @@ def extra(g):
   if mk in '̧̨̦':
    x+=.19*(c-a) if mk=='̨' else 0;y=b-v+(10 if mk!='̦' else -34)
   if base in 'ΑΕΗΙΟΥΩ' and mk=='́':x=a-r-26;y=h-v
+  if ch=='Ά':x+=(c-a)*.16
   if ch=='ģ':mark=part('M16 0L-22 -83');x=(a+c)*.5;y=h+150
   if ch in 'ĽľŤď':mark=part('M0 0L26 99');x=c+65;y=h-103
   g[ch]=join(z,trans(mark,x,y))
@@ -255,7 +256,15 @@ def build(num,style):
  masters['β']='M0 -200V493C0 794 325 747 315 536Q311 373 0 358C445 378 409 -81 0 21'
  if italic:
   masters.update({'a':L['o']+' M336 478V82Q336 -19 403 4','f':'M-61 -183Q65 -188 65 -52V550Q65 743 244 696 M0 456H208','κ':'M0 475V0 M307 475L0 193 M119 295Q272 -53 371 19','l':'M42 706V110Q42 -35 155 17'})
- if i==0:story(masters)
+ if i==0:
+  story(masters)
+  # Normalise the bowl before fitting the full ascender, keeping the
+  # downstroke at the same width as the straight strokes on n and p.
+  for c in 'bdhk':
+   masters[c]=masters[c].replace('V707','V894')
+  masters['δ']=masters['δ'].replace('78 627Q60 709 301 695','78 780Q60 891 301 886')
+  masters['i']=masters['i'].replace('639V690','706V757')
+  masters['j']='M130 449V-72Q120 -260 0 -151 M130 639V690'
  if i==7:
   masters.update({'α':'M330 472C286 235 299 -4 407 0 M310 272C301 561 0 575 0 231C0 -65 269 -74 308 176','η':'M-9 451Q67 501 67 358V0 M67 230C67 576 376 549 376 282V-196','μ':'M0 -197V474 M0 210C0 -80 314 -88 314 218 M314 474V123Q314 4 392 0','ι':'M0 477V124Q0 -30 128 11'})
  g={c:letter(c,d) for c,d in masters.items()}
@@ -282,10 +291,10 @@ def build(num,style):
  fb.setupHorizontalHeader(ascent=1040,descent=-320)
  ps=family.replace(' ','')+'-'+style
  bold=style=='Bold';islight=style=='Light';sn=style if not islight else 'Regular'
- fb.setupNameTable(dict(familyName=family+(' Light' if islight else ''),styleName=sn,typographicFamily=family,typographicSubfamily=style,fullName=family+' '+style,psName=ps,uniqueFontIdentifier='1.120;NGCS;'+ps,version='Version 1.120',manufacturer='Next Gen Creative Systems',designer='Next Gen Creative Systems',copyright=Path('OFL.txt').read_text().splitlines()[0],licenseDescription='This Font Software is licensed under the SIL Open Font License, Version 1.1.',licenseInfoURL='https://openfontlicense.org',vendorURL='https://wearenextgen.io/'))
+ fb.setupNameTable(dict(familyName=family+(' Light' if islight else ''),styleName=sn,typographicFamily=family,typographicSubfamily=style,fullName=family+' '+style,psName=ps,uniqueFontIdentifier='1.121;NGCS;'+ps,version='Version 1.121',manufacturer='Next Gen Creative Systems',designer='Next Gen Creative Systems',copyright=Path('OFL.txt').read_text().splitlines()[0],licenseDescription='This Font Software is licensed under the SIL Open Font License, Version 1.1.',licenseInfoURL='https://openfontlicense.org',vendorURL='https://wearenextgen.io/'))
  fb.setupOS2(sTypoAscender=1040,sTypoDescender=-320,sTypoLineGap=0,usWinAscent=1080,usWinDescent=340,sxHeight=505,sCapHeight=703,usWeightClass=700 if bold else 300 if islight else 400,fsSelection=128+(1 if italic else 32 if bold else 64),version=4,achVendID='NGCS')
  fb.font['head'].macStyle=(1 if bold else 0)+(2 if italic else 0)
- fb.font['head'].fontRevision=1.120;fb.setupPost(italicAngle=-11.31 if italic else 0);fb.setupMaxp()
+ fb.font['head'].fontRevision=1.121;fb.setupPost(italicAngle=-11.31 if italic else 0);fb.setupMaxp()
  ker=[]
  for a in 'ATVYWFOΓΑΔΤΥΦΛ':
   for b in 'ΑΟΥΔΛΤΙVAWYOTaoeουα':
@@ -301,6 +310,11 @@ def build(num,style):
      if a=='T' and b in 'a':continue
      if a=='Γ' and b=='α':continue
      ker.append('pos %s %s %d;'%(mapping[ord(a)],mapping[ord(b)],kval))
+ # Seat lowercase Greek nu in the triangular space after alpha.
+ # These are optical pair adjustments, independent of Latin A/n.
+ tuck=[108,48,130,16,92,44,138,142,125,81,62,165][i]
+ for left in 'ΑΆ':
+  ker.append('pos %s %s -%d;'%(mapping[ord(left)],mapping[ord('ν')],tuck))
  fea='languagesystem DFLT dflt; languagesystem latn dflt; languagesystem grek dflt; feature kern {'+' '.join(ker)+'} kern;'
  export(fb.font,fea,family,style,ps)
  return ps
@@ -311,7 +325,7 @@ def export(font,fea,family,style,ps):
  u.info.familyName=family
  u.info.styleName=style
  u.info.versionMajor=1
- u.info.versionMinor=120
+ u.info.versionMinor=121
  u.info.unitsPerEm=1000
  u.info.ascender=1040
  u.info.descender=-320
