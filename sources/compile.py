@@ -5,7 +5,7 @@ from fontTools.otlLib.builder import buildStatTable
 from fontTools.ttLib.tables._g_l_y_f import GlyphCoordinates, flagOnCurve
 from fontTools.ttLib.removeOverlaps import removeOverlaps
 from array import array
-from fontTools.ttLib.tables._g_l_y_f import flagOverlapSimple
+import accents122, languages122, outline122
 
 def clean_rounding(font):
  # Round-to-grid can create a sliver where two paths meet. Never delete
@@ -48,10 +48,6 @@ for p in sorted(Path('sources').glob('*.ufo')):
  f=TTFont(dest,recalcTimestamp=False)
  removeOverlaps(f,glyphNames=['Theta','aogonek'])
  clean_rounding(f)
- # Fontmake has already removed overlapping contours. Indicate the two
- # remaining intra-glyph touch points after TrueType coordinate rounding.
- touching={'LemonakiSoft-Bold':'Theta','MatineeKefi-Regular':'aogonek'}
- if p.stem in touching:f['glyf'][touching[p.stem]].flags[0]|=flagOverlapSimple
  f['gasp']=newTable('gasp');f['gasp'].version=1;f['gasp'].gaspRange={65535:15}
  f['meta']=newTable('meta');f['meta'].data={'dlng':'Grek,Latn','slng':'Grek,Latn'}
  for id in (16,17):
@@ -62,6 +58,9 @@ for p in sorted(Path('sources').glob('*.ufo')):
  axes=[dict(tag='wght',name='Weight',values=[dict(value=wt,name={400:'Regular',300:'Light',700:'Bold'}[wt],flags=2 if wt==400 else 0)])]
  axes.append(dict(tag='ital',name='Italic',values=[dict(value=1,name='Italic')] if 'Italic' in p.stem else [dict(value=0,name='Roman',flags=2,linkedValue=1)]))
  buildStatTable(f,axes)
+ accents122.refine(f)
+ languages122.refine(f)
+ outline122.refine(f)
  f.save(dest)
  web=Path('fonts/woff2')/family;web.mkdir(exist_ok=True,parents=True)
  f.flavor='woff2';f.save(web/(p.stem+'.woff2'))

@@ -244,7 +244,7 @@ def extra(g):
 def oval(r):return raw(f'M{-r} 0 q0 {r} {r} {r}t{r} {-r}t{-r} {-r}t{-r} {r}Z')
 latin=set(' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\xa0¡¢£¥§¨©ª«®¯°´¶·¸º»¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćĊċČčĎďĐđĒēĖėĘęĚěĞğĠġĢģĦħĪīĮįİıĶķĹĺĻļĽľŁłŃńŅņŇňŐőŒœŔŕŘřŚśŞşŠšŤťŪūŮůŰűŲųŴŵŶŷŸŹźŻżŽžȘșȚțȷˆˇ˘˙˚˛˜˝̧̨̦̀́̂̃̄̆̇̈̊̋̌ẀẁẂẃẄẅẞỲỳ–—‘’‚“”„•…‹›€™−')
 greek=set(chr(o) for o in [894,900,901,902,903,904,905,906,908,910,911,912,*range(913,930),*range(931,975)])
-codes=latin|greek|set(string.printable[:-6])|set('΄΅')
+codes=latin|greek|set(string.printable[:-6])|set('΄΅₹')
 def build(num,style):
  global i,width,weight,contrast,rounding,serif,pad
  i=num;family,width,weight,contrast,rounding,serif,pad=styles[i]
@@ -253,6 +253,8 @@ def build(num,style):
  if style=='Bold':weight*=1.33
  slash=.2 if italic else 0
  masters={**U,**L,**P}
+ # Parallel cap bars, curved shoulder and an open diagonal foot.
+ masters['₹']='M0 686H460 M0 523H460 M90 686C403 686 412 327 100 327H35L367 0'
  masters['β']='M0 -200V493C0 794 325 747 315 536Q311 373 0 358C445 378 409 -81 0 21'
  if italic:
   masters.update({'a':L['o']+' M336 478V82Q336 -19 403 4','f':'M-61 -183Q65 -188 65 -52V550Q65 743 244 696 M0 456H208','κ':'M0 475V0 M307 475L0 193 M119 295Q272 -53 371 19','l':'M42 706V110Q42 -35 155 17'})
@@ -291,10 +293,10 @@ def build(num,style):
  fb.setupHorizontalHeader(ascent=1040,descent=-320)
  ps=family.replace(' ','')+'-'+style
  bold=style=='Bold';islight=style=='Light';sn=style if not islight else 'Regular'
- fb.setupNameTable(dict(familyName=family+(' Light' if islight else ''),styleName=sn,typographicFamily=family,typographicSubfamily=style,fullName=family+' '+style,psName=ps,uniqueFontIdentifier='1.121;NGCS;'+ps,version='Version 1.121',manufacturer='Next Gen Creative Systems',designer='Next Gen Creative Systems',copyright=Path('OFL.txt').read_text().splitlines()[0],licenseDescription='This Font Software is licensed under the SIL Open Font License, Version 1.1.',licenseInfoURL='https://openfontlicense.org',vendorURL='https://wearenextgen.io/'))
+ fb.setupNameTable(dict(familyName=family+(' Light' if islight else ''),styleName=sn,typographicFamily=family,typographicSubfamily=style,fullName=family+' '+style,psName=ps,uniqueFontIdentifier='1.122;NGCS;'+ps,version='Version 1.122',manufacturer='Next Gen Creative Systems',designer='Next Gen Creative Systems',copyright=Path('OFL.txt').read_text().splitlines()[0],licenseDescription='This Font Software is licensed under the SIL Open Font License, Version 1.1.',licenseInfoURL='https://openfontlicense.org',vendorURL='https://wearenextgen.io/'))
  fb.setupOS2(sTypoAscender=1040,sTypoDescender=-320,sTypoLineGap=0,usWinAscent=1080,usWinDescent=340,sxHeight=505,sCapHeight=703,usWeightClass=700 if bold else 300 if islight else 400,fsSelection=128+(1 if italic else 32 if bold else 64),version=4,achVendID='NGCS')
  fb.font['head'].macStyle=(1 if bold else 0)+(2 if italic else 0)
- fb.font['head'].fontRevision=1.121;fb.setupPost(italicAngle=-11.31 if italic else 0);fb.setupMaxp()
+ fb.font['head'].fontRevision=1.122;fb.setupPost(italicAngle=-11.31 if italic else 0);fb.setupMaxp()
  ker=[]
  for a in 'ATVYWFOΓΑΔΤΥΦΛ':
   for b in 'ΑΟΥΔΛΤΙVAWYOTaoeουα':
@@ -325,7 +327,7 @@ def export(font,fea,family,style,ps):
  u.info.familyName=family
  u.info.styleName=style
  u.info.versionMajor=1
- u.info.versionMinor=121
+ u.info.versionMinor=122
  u.info.unitsPerEm=1000
  u.info.ascender=1040
  u.info.descender=-320

@@ -46,6 +46,8 @@ bash sources/build.sh
 
 The standard build regenerates the UFOs from the Python drawings, replacing existing UFO edits. To compile changes made directly to the UFOs, use `bash sources/build.sh --from-ufo`. The output goes to [fonts](fonts).
 
+The compile step builds additional accented forms from each font’s own drawings and refines the TrueType curves. Keep the three Python modules for these changes alongside the UFOs. [Web coverage notes](documentation/web-coverage.md) list the differences between the full web fonts and estimated Google Fonts subsets.
+
 ## Feedback and licensing
 
 Open an issue with the family, style, text, application and screenshot if you spot a problem. Contributors can use the same format to propose changes. [Next Gen Creative Systems](https://wearenextgen.io/) maintains this project.
