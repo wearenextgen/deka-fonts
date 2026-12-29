@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="D" format="2">
+  <advance width="547"/>
+  <unicode hex="0044"/>
+  <outline>
+    <contour>
+      <point x="37" y="26" type="qcurve" smooth="yes"/>
+      <point x="37" y="677" type="line" smooth="yes"/>
+      <point x="37" y="688"/>
+      <point x="54" y="703"/>
+      <point x="65" y="703" type="qcurve" smooth="yes"/>
+      <point x="200" y="703" type="line" smooth="yes"/>
+      <point x="275" y="703"/>
+      <point x="337" y="672" type="qcurve" smooth="yes"/>
+      <point x="393" y="643"/>
+      <point x="434" y="591" type="qcurve" smooth="yes"/>
+      <point x="471" y="542"/>
+      <point x="491" y="478" type="qcurve" smooth="yes"/>
+      <point x="510" y="417"/>
+      <point x="510" y="286"/>
+      <point x="491" y="225" type="qcurve" smooth="yes"/>
+      <point x="471" y="161"/>
+      <point x="434" y="112" type="qcurve" smooth="yes"/>
+      <point x="393" y="60"/>
+      <point x="337" y="31" type="qcurve" smooth="yes"/>
+      <point x="275" y="0"/>
+      <point x="200" y="0" type="qcurve" smooth="yes"/>
+      <point x="65" y="0" type="line" smooth="yes"/>
+      <point x="54" y="0"/>
+      <point x="37" y="15"/>
+    </contour>
+    <contour>
+      <point x="93" y="53" type="line"/>
+      <point x="200" y="53" type="line" smooth="yes"/>
+      <point x="261" y="53"/>
+      <point x="310" y="77" type="qcurve" smooth="yes"/>
+      <point x="356" y="101"/>
+      <point x="389" y="143" type="qcurve" smooth="yes"/>
+      <point x="420" y="185"/>
+      <point x="437" y="239" type="qcurve" smooth="yes"/>
+      <point x="454" y="293"/>
+      <point x="454" y="410"/>
+      <point x="437" y="464" type="qcurve" smooth="yes"/>
+      <point x="420" y="518"/>
+      <point x="389" y="560" type="qcurve" smooth="yes"/>
+      <point x="356" y="602"/>
+      <point x="310" y="626" type="qcurve" smooth="yes"/>
+      <point x="261" y="650"/>
+      <point x="200" y="650" type="qcurve" smooth="yes"/>
+      <point x="93" y="650" type="line"/>
+    </contour>
+  </outline>
+</glyph>

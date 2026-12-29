@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E.ss01" format="2">
+  <advance width="626"/>
+  <outline>
+    <contour>
+      <point x="23" y="0" type="line"/>
+      <point x="23" y="703" type="line"/>
+      <point x="599" y="703" type="line"/>
+      <point x="599" y="513" type="line"/>
+      <point x="320" y="513" type="line"/>
+      <point x="320" y="443" type="line"/>
+      <point x="524" y="443" type="line"/>
+      <point x="524" y="263" type="line"/>
+      <point x="320" y="263" type="line"/>
+      <point x="320" y="191" type="line"/>
+      <point x="603" y="191" type="line"/>
+      <point x="603" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

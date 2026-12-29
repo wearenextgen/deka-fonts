@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kappa" format="2">
+  <advance width="543"/>
+  <unicode hex="039A"/>
+  <outline>
+    <contour>
+      <point x="93" y="26" type="line" smooth="yes"/>
+      <point x="93" y="15"/>
+      <point x="77" y="0"/>
+      <point x="53" y="0"/>
+      <point x="37" y="15"/>
+      <point x="37" y="26" type="qcurve" smooth="yes"/>
+      <point x="37" y="298" type="line"/>
+      <point x="37" y="298"/>
+      <point x="37" y="298" type="qcurve"/>
+      <point x="37" y="677" type="line" smooth="yes"/>
+      <point x="37" y="688"/>
+      <point x="53" y="703"/>
+      <point x="77" y="703"/>
+      <point x="93" y="688"/>
+      <point x="93" y="677" type="qcurve" smooth="yes"/>
+      <point x="93" y="363" type="line"/>
+      <point x="435" y="695" type="line" smooth="yes"/>
+      <point x="443" y="703"/>
+      <point x="466" y="703"/>
+      <point x="483" y="688"/>
+      <point x="483" y="666"/>
+      <point x="475" y="658" type="qcurve" smooth="yes"/>
+      <point x="247" y="436" type="line"/>
+      <point x="502" y="40" type="line" smooth="yes"/>
+      <point x="508" y="31"/>
+      <point x="502" y="10"/>
+      <point x="483" y="-2"/>
+      <point x="460" y="3"/>
+      <point x="454" y="13" type="qcurve" smooth="yes"/>
+      <point x="206" y="397" type="line"/>
+      <point x="93" y="287" type="line"/>
+    </contour>
+  </outline>
+</glyph>

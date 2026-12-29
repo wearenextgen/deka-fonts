@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tau" format="2">
+  <advance width="450"/>
+  <unicode hex="03C4"/>
+  <outline>
+    <contour>
+      <point x="19" y="547" type="line"/>
+      <point x="431" y="547" type="line"/>
+      <point x="431" y="410" type="line"/>
+      <point x="309" y="410" type="line"/>
+      <point x="309" y="190" type="line" smooth="yes"/>
+      <point x="309" y="160"/>
+      <point x="323" y="148" type="qcurve" smooth="yes"/>
+      <point x="340" y="134"/>
+      <point x="377" y="145" type="qcurve"/>
+      <point x="377" y="6" type="line"/>
+      <point x="232" y="-17"/>
+      <point x="175" y="45" type="qcurve" smooth="yes"/>
+      <point x="136" y="86"/>
+      <point x="136" y="165" type="qcurve" smooth="yes"/>
+      <point x="136" y="410" type="line"/>
+      <point x="19" y="410" type="line"/>
+    </contour>
+  </outline>
+</glyph>

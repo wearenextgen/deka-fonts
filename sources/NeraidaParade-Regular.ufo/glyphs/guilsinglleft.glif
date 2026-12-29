@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglleft" format="2">
+  <advance width="227"/>
+  <unicode hex="2039"/>
+  <outline>
+    <contour>
+      <point x="139" y="435" type="line" smooth="yes"/>
+      <point x="142" y="440"/>
+      <point x="152" y="447"/>
+      <point x="164" y="449"/>
+      <point x="176" y="448"/>
+      <point x="187" y="442"/>
+      <point x="194" y="433"/>
+      <point x="197" y="422"/>
+      <point x="195" y="410"/>
+      <point x="192" y="405" type="qcurve" smooth="yes"/>
+      <point x="98" y="258" type="line"/>
+      <point x="192" y="111" type="line" smooth="yes"/>
+      <point x="195" y="106"/>
+      <point x="197" y="94"/>
+      <point x="194" y="83"/>
+      <point x="187" y="74"/>
+      <point x="176" y="68"/>
+      <point x="164" y="67"/>
+      <point x="152" y="69"/>
+      <point x="142" y="76"/>
+      <point x="139" y="81" type="qcurve" smooth="yes"/>
+      <point x="35" y="243" type="line" smooth="yes"/>
+      <point x="26" y="258"/>
+      <point x="35" y="273" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

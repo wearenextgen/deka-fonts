@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonos" format="2">
+  <advance width="180"/>
+  <unicode hex="0384"/>
+  <outline>
+    <contour>
+      <point x="96" y="694" type="line" smooth="yes"/>
+      <point x="91" y="686"/>
+      <point x="78" y="676"/>
+      <point x="62" y="672"/>
+      <point x="45" y="674"/>
+      <point x="30" y="683"/>
+      <point x="20" y="696"/>
+      <point x="16" y="712"/>
+      <point x="18" y="729"/>
+      <point x="22" y="736" type="qcurve" smooth="yes"/>
+      <point x="84" y="842" type="line" smooth="yes"/>
+      <point x="89" y="850"/>
+      <point x="102" y="860"/>
+      <point x="118" y="864"/>
+      <point x="135" y="862"/>
+      <point x="150" y="853"/>
+      <point x="160" y="840"/>
+      <point x="164" y="824"/>
+      <point x="162" y="807"/>
+      <point x="158" y="800" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

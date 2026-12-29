@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iota" format="2">
+  <advance width="287"/>
+  <unicode hex="03B9"/>
+  <outline>
+    <contour>
+      <point x="120" y="3" type="qcurve" smooth="yes"/>
+      <point x="88" y="13"/>
+      <point x="48" y="61"/>
+      <point x="38" y="126"/>
+      <point x="51" y="160" type="qcurve" smooth="yes"/>
+      <point x="53" y="166"/>
+      <point x="69" y="198"/>
+      <point x="77" y="215" type="qcurve"/>
+      <point x="93" y="245"/>
+      <point x="108" y="286"/>
+      <point x="107" y="320"/>
+      <point x="90" y="359"/>
+      <point x="74" y="387" type="qcurve" smooth="yes"/>
+      <point x="62" y="407"/>
+      <point x="55" y="433"/>
+      <point x="59" y="446" type="qcurve" smooth="yes"/>
+      <point x="66" y="473"/>
+      <point x="117" y="505"/>
+      <point x="154" y="505" type="qcurve" smooth="yes"/>
+      <point x="178" y="505"/>
+      <point x="204" y="499"/>
+      <point x="216" y="489" type="qcurve" smooth="yes"/>
+      <point x="242" y="469"/>
+      <point x="240" y="401"/>
+      <point x="211" y="337" type="qcurve" smooth="yes"/>
+      <point x="195" y="301"/>
+      <point x="179" y="254"/>
+      <point x="179" y="216"/>
+      <point x="197" y="179"/>
+      <point x="214" y="153" type="qcurve" smooth="yes"/>
+      <point x="244" y="108"/>
+      <point x="246" y="45"/>
+      <point x="216" y="22" type="qcurve" smooth="yes"/>
+      <point x="198" y="8"/>
+      <point x="142" y="-3"/>
+    </contour>
+  </outline>
+</glyph>

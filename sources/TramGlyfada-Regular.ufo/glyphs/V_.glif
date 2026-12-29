@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance width="435"/>
+  <unicode hex="0056"/>
+  <outline>
+    <contour>
+      <point x="36" y="688" type="line"/>
+      <point x="124" y="703" type="line"/>
+      <point x="218" y="234" type="line"/>
+      <point x="311" y="703" type="line"/>
+      <point x="399" y="688" type="line"/>
+      <point x="261" y="0" type="line"/>
+      <point x="174" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

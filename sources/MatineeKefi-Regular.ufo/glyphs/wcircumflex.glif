@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wcircumflex" format="2">
+  <advance width="904"/>
+  <unicode hex="0175"/>
+  <outline>
+    <contour>
+      <point x="24" y="486" type="line"/>
+      <point x="203" y="499" type="line"/>
+      <point x="236" y="257" type="line"/>
+      <point x="350" y="400" type="line"/>
+      <point x="514" y="383" type="line"/>
+      <point x="561" y="253" type="line"/>
+      <point x="714" y="519" type="line"/>
+      <point x="880" y="467" type="line"/>
+      <point x="624" y="22" type="line"/>
+      <point x="454" y="31" type="line"/>
+      <point x="395" y="195" type="line"/>
+      <point x="251" y="14" type="line"/>
+      <point x="84" y="41" type="line"/>
+    </contour>
+    <contour>
+      <point x="407" y="589" type="line"/>
+      <point x="402" y="583"/>
+      <point x="386" y="577"/>
+      <point x="369" y="576"/>
+      <point x="353" y="583"/>
+      <point x="341" y="594"/>
+      <point x="335" y="610"/>
+      <point x="334" y="627"/>
+      <point x="341" y="643"/>
+      <point x="347" y="649" type="qcurve" smooth="yes"/>
+      <point x="422" y="726" type="line"/>
+      <point x="427" y="732"/>
+      <point x="443" y="738"/>
+      <point x="460" y="739"/>
+      <point x="476" y="732"/>
+      <point x="482" y="726" type="qcurve"/>
+      <point x="482" y="726"/>
+      <point x="482" y="726" type="qcurve"/>
+      <point x="557" y="649" type="line" smooth="yes"/>
+      <point x="563" y="643"/>
+      <point x="570" y="627"/>
+      <point x="569" y="610"/>
+      <point x="563" y="594"/>
+      <point x="551" y="583"/>
+      <point x="535" y="576"/>
+      <point x="518" y="577"/>
+      <point x="502" y="583"/>
+      <point x="497" y="589" type="qcurve"/>
+      <point x="452" y="635" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gamma" format="2">
+  <advance width="509"/>
+  <unicode hex="0393"/>
+  <outline>
+    <contour>
+      <point x="131" y="39" type="line" smooth="yes"/>
+      <point x="129" y="31"/>
+      <point x="120" y="17"/>
+      <point x="106" y="6"/>
+      <point x="89" y="0"/>
+      <point x="71" y="0"/>
+      <point x="57" y="6"/>
+      <point x="47" y="17"/>
+      <point x="43" y="31"/>
+      <point x="45" y="39" type="qcurve" smooth="yes"/>
+      <point x="170" y="664" type="line"/>
+      <point x="171" y="672"/>
+      <point x="181" y="686"/>
+      <point x="195" y="697"/>
+      <point x="212" y="703"/>
+      <point x="221" y="703" type="qcurve" smooth="yes"/>
+      <point x="570" y="703" type="line" smooth="yes"/>
+      <point x="578" y="703"/>
+      <point x="593" y="697"/>
+      <point x="603" y="686"/>
+      <point x="606" y="672"/>
+      <point x="603" y="656"/>
+      <point x="594" y="642"/>
+      <point x="580" y="631"/>
+      <point x="563" y="625"/>
+      <point x="554" y="625" type="qcurve" smooth="yes"/>
+      <point x="248" y="625" type="line"/>
+    </contour>
+  </outline>
+</glyph>

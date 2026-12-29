@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eta" format="2">
+  <advance width="615"/>
+  <unicode hex="0397"/>
+  <outline>
+    <contour>
+      <point x="42" y="42" type="qcurve" smooth="yes"/>
+      <point x="42" y="69"/>
+      <point x="61" y="79" type="qcurve"/>
+      <point x="61" y="624" type="line"/>
+      <point x="42" y="634"/>
+      <point x="42" y="661" type="qcurve" smooth="yes"/>
+      <point x="42" y="703"/>
+      <point x="136" y="703"/>
+      <point x="136" y="661" type="qcurve" smooth="yes"/>
+      <point x="136" y="634"/>
+      <point x="117" y="624" type="qcurve"/>
+      <point x="117" y="383" type="line"/>
+      <point x="498" y="383" type="line"/>
+      <point x="498" y="624" type="line"/>
+      <point x="479" y="634"/>
+      <point x="479" y="661" type="qcurve" smooth="yes"/>
+      <point x="479" y="703"/>
+      <point x="573" y="703"/>
+      <point x="573" y="661" type="qcurve" smooth="yes"/>
+      <point x="573" y="634"/>
+      <point x="554" y="624" type="qcurve"/>
+      <point x="554" y="79" type="line"/>
+      <point x="573" y="69"/>
+      <point x="573" y="42" type="qcurve" smooth="yes"/>
+      <point x="573" y="0"/>
+      <point x="479" y="0"/>
+      <point x="479" y="42" type="qcurve" smooth="yes"/>
+      <point x="479" y="69"/>
+      <point x="498" y="79" type="qcurve"/>
+      <point x="498" y="333" type="line"/>
+      <point x="117" y="333" type="line"/>
+      <point x="117" y="79" type="line"/>
+      <point x="136" y="69"/>
+      <point x="136" y="42" type="qcurve" smooth="yes"/>
+      <point x="136" y="0"/>
+      <point x="42" y="0"/>
+    </contour>
+  </outline>
+</glyph>

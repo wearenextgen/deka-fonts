@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iota" format="2">
+  <advance width="374"/>
+  <unicode hex="0399"/>
+  <outline>
+    <contour>
+      <point x="78" y="636" type="line" smooth="yes"/>
+      <point x="67" y="636"/>
+      <point x="50" y="650"/>
+      <point x="50" y="671"/>
+      <point x="67" y="686"/>
+      <point x="78" y="686" type="qcurve" smooth="yes"/>
+      <point x="146" y="686" type="line"/>
+      <point x="157" y="703"/>
+      <point x="216" y="703"/>
+      <point x="227" y="686" type="qcurve"/>
+      <point x="296" y="686" type="line" smooth="yes"/>
+      <point x="307" y="686"/>
+      <point x="324" y="671"/>
+      <point x="324" y="650"/>
+      <point x="307" y="636"/>
+      <point x="296" y="636" type="qcurve" smooth="yes"/>
+      <point x="227" y="636" type="line"/>
+      <point x="223" y="628"/>
+      <point x="214" y="624" type="qcurve"/>
+      <point x="214" y="79" type="line"/>
+      <point x="223" y="75"/>
+      <point x="227" y="67" type="qcurve"/>
+      <point x="296" y="67" type="line" smooth="yes"/>
+      <point x="307" y="67"/>
+      <point x="324" y="53"/>
+      <point x="324" y="32"/>
+      <point x="307" y="17"/>
+      <point x="296" y="17" type="qcurve" smooth="yes"/>
+      <point x="227" y="17" type="line"/>
+      <point x="216" y="0"/>
+      <point x="157" y="0"/>
+      <point x="146" y="17" type="qcurve"/>
+      <point x="78" y="17" type="line" smooth="yes"/>
+      <point x="67" y="17"/>
+      <point x="50" y="32"/>
+      <point x="50" y="53"/>
+      <point x="67" y="67"/>
+      <point x="78" y="67" type="qcurve" smooth="yes"/>
+      <point x="146" y="67" type="line"/>
+      <point x="150" y="75"/>
+      <point x="158" y="79" type="qcurve"/>
+      <point x="158" y="624" type="line"/>
+      <point x="150" y="628"/>
+      <point x="146" y="636" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

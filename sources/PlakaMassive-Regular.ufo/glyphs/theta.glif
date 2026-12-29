@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="theta" format="2">
+  <advance width="761"/>
+  <unicode hex="03B8"/>
+  <outline>
+    <contour>
+      <point x="23" y="140" type="line"/>
+      <point x="23" y="564" type="line"/>
+      <point x="170" y="703" type="line"/>
+      <point x="588" y="703" type="line"/>
+      <point x="738" y="564" type="line"/>
+      <point x="738" y="140" type="line"/>
+      <point x="588" y="0" type="line"/>
+      <point x="170" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="289" y="418" type="line"/>
+      <point x="474" y="418" type="line"/>
+      <point x="474" y="504" type="line"/>
+      <point x="437" y="542" type="line"/>
+      <point x="327" y="542" type="line"/>
+      <point x="289" y="505" type="line"/>
+    </contour>
+    <contour>
+      <point x="289" y="201" type="line"/>
+      <point x="327" y="163" type="line"/>
+      <point x="437" y="163" type="line"/>
+      <point x="474" y="200" type="line"/>
+      <point x="474" y="282" type="line"/>
+      <point x="289" y="282" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilondieresis" format="2">
+  <advance width="970"/>
+  <unicode hex="03AB"/>
+  <outline>
+    <contour>
+      <point x="23" y="703" type="line"/>
+      <point x="370" y="703" type="line"/>
+      <point x="488" y="422" type="line"/>
+      <point x="603" y="703" type="line"/>
+      <point x="947" y="703" type="line"/>
+      <point x="648" y="227" type="line"/>
+      <point x="648" y="0" type="line"/>
+      <point x="327" y="0" type="line"/>
+      <point x="327" y="227" type="line"/>
+    </contour>
+    <contour>
+      <point x="362" y="843"/>
+      <point x="444" y="843"/>
+      <point x="444" y="761"/>
+      <point x="362" y="761"/>
+    </contour>
+    <contour>
+      <point x="526" y="843"/>
+      <point x="608" y="843"/>
+      <point x="608" y="761"/>
+      <point x="526" y="761"/>
+    </contour>
+  </outline>
+</glyph>

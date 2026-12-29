@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iota" format="2">
+  <advance width="309"/>
+  <unicode hex="03B9"/>
+  <outline>
+    <contour>
+      <point x="60" y="477" type="line"/>
+      <point x="249" y="507" type="line"/>
+      <point x="182" y="144" type="line"/>
+      <point x="277" y="166" type="line"/>
+      <point x="248" y="28" type="line"/>
+      <point x="32" y="17" type="line"/>
+    </contour>
+  </outline>
+</glyph>

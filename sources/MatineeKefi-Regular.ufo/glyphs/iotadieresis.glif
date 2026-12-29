@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadieresis" format="2">
+  <advance width="294"/>
+  <unicode hex="03CA"/>
+  <outline>
+    <contour>
+      <point x="53" y="477" type="line"/>
+      <point x="242" y="507" type="line"/>
+      <point x="175" y="144" type="line"/>
+      <point x="270" y="166" type="line"/>
+      <point x="241" y="28" type="line"/>
+      <point x="25" y="17" type="line"/>
+    </contour>
+    <contour>
+      <point x="24" y="647"/>
+      <point x="106" y="647"/>
+      <point x="106" y="565"/>
+      <point x="24" y="565"/>
+    </contour>
+    <contour>
+      <point x="188" y="647"/>
+      <point x="270" y="647"/>
+      <point x="270" y="565"/>
+      <point x="188" y="565"/>
+    </contour>
+  </outline>
+</glyph>

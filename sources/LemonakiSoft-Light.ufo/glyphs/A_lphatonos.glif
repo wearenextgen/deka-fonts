@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphatonos" format="2">
+  <advance width="683"/>
+  <unicode hex="0386"/>
+  <outline>
+    <contour>
+      <point x="225" y="19" type="line" smooth="yes"/>
+      <point x="221" y="8"/>
+      <point x="201" y="-2"/>
+      <point x="179" y="4"/>
+      <point x="168" y="24"/>
+      <point x="171" y="34" type="qcurve" smooth="yes"/>
+      <point x="381" y="684" type="line" smooth="yes"/>
+      <point x="385" y="695"/>
+      <point x="405" y="705"/>
+      <point x="416" y="702" type="qcurve" smooth="yes"/>
+      <point x="430" y="698"/>
+      <point x="435" y="684" type="qcurve" smooth="yes"/>
+      <point x="645" y="34" type="line" smooth="yes"/>
+      <point x="648" y="24"/>
+      <point x="637" y="4"/>
+      <point x="615" y="-2"/>
+      <point x="595" y="8"/>
+      <point x="591" y="19" type="qcurve" smooth="yes"/>
+      <point x="529" y="212" type="line"/>
+      <point x="287" y="212" type="line"/>
+    </contour>
+    <contour>
+      <point x="304" y="265" type="line"/>
+      <point x="512" y="265" type="line"/>
+      <point x="408" y="586" type="line"/>
+    </contour>
+    <contour>
+      <point x="79" y="563" type="line" smooth="yes"/>
+      <point x="74" y="555"/>
+      <point x="56" y="551"/>
+      <point x="40" y="560"/>
+      <point x="35" y="578"/>
+      <point x="40" y="586" type="qcurve" smooth="yes"/>
+      <point x="102" y="692" type="line" smooth="yes"/>
+      <point x="107" y="700"/>
+      <point x="125" y="705"/>
+      <point x="141" y="695"/>
+      <point x="145" y="677"/>
+      <point x="141" y="669" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

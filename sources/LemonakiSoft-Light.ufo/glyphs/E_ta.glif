@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eta" format="2">
+  <advance width="542"/>
+  <unicode hex="0397"/>
+  <outline>
+    <contour>
+      <point x="93" y="26" type="line" smooth="yes"/>
+      <point x="93" y="15"/>
+      <point x="77" y="0"/>
+      <point x="53" y="0"/>
+      <point x="37" y="15"/>
+      <point x="37" y="26" type="qcurve" smooth="yes"/>
+      <point x="37" y="677" type="line" smooth="yes"/>
+      <point x="37" y="688"/>
+      <point x="53" y="703"/>
+      <point x="77" y="703"/>
+      <point x="93" y="688"/>
+      <point x="93" y="677" type="qcurve" smooth="yes"/>
+      <point x="93" y="384" type="line"/>
+      <point x="449" y="384" type="line"/>
+      <point x="449" y="677" type="line" smooth="yes"/>
+      <point x="449" y="688"/>
+      <point x="465" y="703"/>
+      <point x="489" y="703"/>
+      <point x="505" y="688"/>
+      <point x="505" y="677" type="qcurve" smooth="yes"/>
+      <point x="505" y="26" type="line" smooth="yes"/>
+      <point x="505" y="15"/>
+      <point x="489" y="0"/>
+      <point x="465" y="0"/>
+      <point x="449" y="15"/>
+      <point x="449" y="26" type="qcurve" smooth="yes"/>
+      <point x="449" y="332" type="line"/>
+      <point x="93" y="332" type="line"/>
+    </contour>
+  </outline>
+</glyph>

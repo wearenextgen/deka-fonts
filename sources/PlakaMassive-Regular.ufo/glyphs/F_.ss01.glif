@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="F.ss01" format="2">
+  <advance width="624"/>
+  <outline>
+    <contour>
+      <point x="23" y="0" type="line"/>
+      <point x="23" y="703" type="line"/>
+      <point x="601" y="703" type="line"/>
+      <point x="601" y="495" type="line"/>
+      <point x="323" y="495" type="line"/>
+      <point x="323" y="403" type="line"/>
+      <point x="509" y="403" type="line"/>
+      <point x="509" y="203" type="line"/>
+      <point x="323" y="203" type="line"/>
+      <point x="323" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

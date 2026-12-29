@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicron" format="2">
+  <advance width="914"/>
+  <unicode hex="039F"/>
+  <outline>
+    <contour>
+      <point x="17" y="162" type="line"/>
+      <point x="17" y="538" type="line"/>
+      <point x="187" y="710" type="line"/>
+      <point x="731" y="710" type="line"/>
+      <point x="897" y="538" type="line"/>
+      <point x="897" y="162" type="line"/>
+      <point x="728" y="-8" type="line"/>
+      <point x="184" y="-8" type="line"/>
+    </contour>
+    <contour>
+      <point x="323" y="238" type="line"/>
+      <point x="365" y="199" type="line"/>
+      <point x="548" y="199" type="line"/>
+      <point x="595" y="238" type="line"/>
+      <point x="595" y="460" type="line"/>
+      <point x="548" y="503" type="line"/>
+      <point x="366" y="503" type="line"/>
+      <point x="323" y="460" type="line"/>
+    </contour>
+  </outline>
+</glyph>

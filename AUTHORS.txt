@@ -1,0 +1,3 @@
+# Copyright holders for the Deka font project.
+# See CONTRIBUTORS.txt for individual contributors.
+Next Gen Creative Systems <info@wearenextgen.io>

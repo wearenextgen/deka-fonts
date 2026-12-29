@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zeta" format="2">
+  <advance width="869"/>
+  <unicode hex="0396"/>
+  <outline>
+    <contour>
+      <point x="271" y="580" type="line"/>
+      <point x="271" y="701" type="line"/>
+      <point x="775" y="701" type="line"/>
+      <point x="845" y="602" type="line"/>
+      <point x="283" y="138" type="line"/>
+      <point x="610" y="138" type="line"/>
+      <point x="610" y="17" type="line"/>
+      <point x="94" y="17" type="line"/>
+      <point x="24" y="116" type="line"/>
+      <point x="586" y="580" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eta" format="2">
+  <advance width="552"/>
+  <unicode hex="0397"/>
+  <outline>
+    <contour>
+      <point x="29" y="0" type="line"/>
+      <point x="29" y="76" type="line"/>
+      <point x="77" y="76" type="line"/>
+      <point x="77" y="622" type="line"/>
+      <point x="29" y="622" type="line"/>
+      <point x="29" y="703" type="line"/>
+      <point x="240" y="703" type="line"/>
+      <point x="240" y="622" type="line"/>
+      <point x="197" y="622" type="line"/>
+      <point x="197" y="421" type="line"/>
+      <point x="355" y="421" type="line"/>
+      <point x="355" y="622" type="line"/>
+      <point x="312" y="622" type="line"/>
+      <point x="312" y="703" type="line"/>
+      <point x="523" y="703" type="line"/>
+      <point x="523" y="622" type="line"/>
+      <point x="475" y="622" type="line"/>
+      <point x="475" y="76" type="line"/>
+      <point x="523" y="76" type="line"/>
+      <point x="523" y="0" type="line"/>
+      <point x="312" y="0" type="line"/>
+      <point x="312" y="76" type="line"/>
+      <point x="355" y="76" type="line"/>
+      <point x="355" y="320" type="line"/>
+      <point x="310" y="320" type="line"/>
+      <point x="276" y="275" type="line"/>
+      <point x="242" y="320" type="line"/>
+      <point x="197" y="320" type="line"/>
+      <point x="197" y="76" type="line"/>
+      <point x="240" y="76" type="line"/>
+      <point x="240" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

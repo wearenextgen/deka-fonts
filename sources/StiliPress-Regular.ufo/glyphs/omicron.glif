@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicron" format="2">
+  <advance width="459"/>
+  <unicode hex="03BF"/>
+  <outline>
+    <contour>
+      <point x="13" y="166" type="qcurve" smooth="yes"/>
+      <point x="13" y="340" type="line" smooth="yes"/>
+      <point x="13" y="383"/>
+      <point x="49" y="447"/>
+      <point x="111" y="490"/>
+      <point x="188" y="512"/>
+      <point x="271" y="512"/>
+      <point x="348" y="490"/>
+      <point x="410" y="447"/>
+      <point x="446" y="383"/>
+      <point x="446" y="340" type="qcurve" smooth="yes"/>
+      <point x="446" y="166" type="line" smooth="yes"/>
+      <point x="446" y="122"/>
+      <point x="410" y="57"/>
+      <point x="348" y="14"/>
+      <point x="271" y="-8"/>
+      <point x="188" y="-8"/>
+      <point x="111" y="14"/>
+      <point x="49" y="57"/>
+      <point x="13" y="122"/>
+    </contour>
+    <contour>
+      <point x="181" y="158" type="line" smooth="yes"/>
+      <point x="181" y="114"/>
+      <point x="230" y="114" type="qcurve" smooth="yes"/>
+      <point x="278" y="114"/>
+      <point x="278" y="158" type="qcurve" smooth="yes"/>
+      <point x="278" y="347" type="line" smooth="yes"/>
+      <point x="278" y="389"/>
+      <point x="229" y="389" type="qcurve" smooth="yes"/>
+      <point x="181" y="389"/>
+      <point x="181" y="347" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

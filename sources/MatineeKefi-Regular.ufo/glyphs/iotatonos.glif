@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotatonos" format="2">
+  <advance width="293"/>
+  <unicode hex="03AF"/>
+  <outline>
+    <contour>
+      <point x="52" y="477" type="line"/>
+      <point x="241" y="507" type="line"/>
+      <point x="174" y="144" type="line"/>
+      <point x="269" y="166" type="line"/>
+      <point x="240" y="28" type="line"/>
+      <point x="24" y="17" type="line"/>
+    </contour>
+    <contour>
+      <point x="152" y="586" type="line" smooth="yes"/>
+      <point x="148" y="579"/>
+      <point x="134" y="569"/>
+      <point x="118" y="565"/>
+      <point x="101" y="567"/>
+      <point x="87" y="575"/>
+      <point x="77" y="589"/>
+      <point x="72" y="605"/>
+      <point x="75" y="622"/>
+      <point x="79" y="629" type="qcurve" smooth="yes"/>
+      <point x="141" y="735" type="line"/>
+      <point x="145" y="743"/>
+      <point x="159" y="753"/>
+      <point x="175" y="757"/>
+      <point x="192" y="755"/>
+      <point x="206" y="746"/>
+      <point x="216" y="733"/>
+      <point x="221" y="716"/>
+      <point x="218" y="700"/>
+      <point x="214" y="692" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

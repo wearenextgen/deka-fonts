@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rho" format="2">
+  <advance width="555"/>
+  <unicode hex="03A1"/>
+  <outline>
+    <contour>
+      <point x="29" y="0" type="qcurve"/>
+      <point x="29" y="77" type="line"/>
+      <point x="88" y="77" type="line"/>
+      <point x="88" y="659" type="line"/>
+      <point x="149" y="703" type="line"/>
+      <point x="294" y="703" type="line" smooth="yes"/>
+      <point x="353" y="703"/>
+      <point x="402" y="680" type="qcurve" smooth="yes"/>
+      <point x="445" y="660"/>
+      <point x="475" y="624" type="qcurve" smooth="yes"/>
+      <point x="500" y="592"/>
+      <point x="513" y="552" type="qcurve" smooth="yes"/>
+      <point x="526" y="515"/>
+      <point x="526" y="434"/>
+      <point x="513" y="396" type="qcurve" smooth="yes"/>
+      <point x="500" y="356"/>
+      <point x="475" y="325" type="qcurve" smooth="yes"/>
+      <point x="445" y="289"/>
+      <point x="402" y="268" type="qcurve" smooth="yes"/>
+      <point x="353" y="245"/>
+      <point x="294" y="245" type="qcurve" smooth="yes"/>
+      <point x="211" y="245" type="line"/>
+      <point x="211" y="77" type="line"/>
+      <point x="270" y="77" type="line"/>
+      <point x="270" y="0" type="line"/>
+      <point x="149" y="21"/>
+    </contour>
+    <contour>
+      <point x="211" y="334" type="line"/>
+      <point x="294" y="334" type="line" smooth="yes"/>
+      <point x="340" y="334"/>
+      <point x="369" y="370" type="qcurve" smooth="yes"/>
+      <point x="385" y="390"/>
+      <point x="394" y="417" type="qcurve" smooth="yes"/>
+      <point x="403" y="444"/>
+      <point x="403" y="504"/>
+      <point x="394" y="532" type="qcurve" smooth="yes"/>
+      <point x="385" y="559"/>
+      <point x="369" y="578" type="qcurve" smooth="yes"/>
+      <point x="340" y="614"/>
+      <point x="294" y="614" type="qcurve" smooth="yes"/>
+      <point x="211" y="614" type="line"/>
+    </contour>
+  </outline>
+</glyph>

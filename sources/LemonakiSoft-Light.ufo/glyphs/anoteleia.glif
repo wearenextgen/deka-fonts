@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="anoteleia" format="2">
+  <advance width="130"/>
+  <unicode hex="0387"/>
+  <outline>
+    <contour>
+      <point x="93" y="288" type="line" smooth="yes"/>
+      <point x="93" y="277"/>
+      <point x="77" y="262"/>
+      <point x="53" y="262"/>
+      <point x="37" y="277"/>
+      <point x="37" y="288" type="qcurve" smooth="yes"/>
+      <point x="37" y="294" type="line" smooth="yes"/>
+      <point x="37" y="305"/>
+      <point x="53" y="320"/>
+      <point x="77" y="320"/>
+      <point x="93" y="305"/>
+      <point x="93" y="294" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

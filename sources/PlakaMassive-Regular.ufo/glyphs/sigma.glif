@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigma" format="2">
+  <advance width="844"/>
+  <unicode hex="03C3"/>
+  <outline>
+    <contour>
+      <point x="23" y="117" type="line"/>
+      <point x="23" y="383" type="line"/>
+      <point x="156" y="512" type="line"/>
+      <point x="821" y="512" type="line"/>
+      <point x="821" y="368" type="line"/>
+      <point x="706" y="368" type="line"/>
+      <point x="740" y="315" type="line"/>
+      <point x="740" y="121" type="line"/>
+      <point x="601" y="-8" type="line"/>
+      <point x="159" y="-8" type="line"/>
+    </contour>
+    <contour>
+      <point x="283" y="187" type="line"/>
+      <point x="319" y="155" type="line"/>
+      <point x="436" y="155" type="line"/>
+      <point x="474" y="187" type="line"/>
+      <point x="474" y="308" type="line"/>
+      <point x="435" y="339" type="line"/>
+      <point x="321" y="339" type="line"/>
+      <point x="283" y="308" type="line"/>
+    </contour>
+  </outline>
+</glyph>

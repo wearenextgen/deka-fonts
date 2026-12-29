@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iota" format="2">
+  <advance width="280"/>
+  <unicode hex="03B9"/>
+  <outline>
+    <contour>
+      <point x="27" y="547" type="line"/>
+      <point x="200" y="547" type="line"/>
+      <point x="200" y="170" type="line" smooth="yes"/>
+      <point x="200" y="151"/>
+      <point x="210" y="141" type="qcurve" smooth="yes"/>
+      <point x="222" y="128"/>
+      <point x="253" y="133" type="qcurve"/>
+      <point x="253" y="4" type="line"/>
+      <point x="99" y="-14"/>
+      <point x="50" y="51" type="qcurve" smooth="yes"/>
+      <point x="27" y="82"/>
+      <point x="27" y="130" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

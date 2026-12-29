@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="278"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="42" y="726" type="qcurve" smooth="yes"/>
+      <point x="35" y="735"/>
+      <point x="40" y="756"/>
+      <point x="59" y="768"/>
+      <point x="82" y="763"/>
+      <point x="88" y="754" type="qcurve" smooth="yes"/>
+      <point x="241" y="538"/>
+      <point x="241" y="315" type="qcurve" smooth="yes"/>
+      <point x="241" y="92"/>
+      <point x="89" y="-136" type="qcurve" smooth="yes"/>
+      <point x="83" y="-145"/>
+      <point x="60" y="-150"/>
+      <point x="40" y="-138"/>
+      <point x="35" y="-117"/>
+      <point x="41" y="-108" type="qcurve" smooth="yes"/>
+      <point x="185" y="106"/>
+      <point x="185" y="315" type="qcurve" smooth="yes"/>
+      <point x="185" y="522"/>
+    </contour>
+  </outline>
+</glyph>

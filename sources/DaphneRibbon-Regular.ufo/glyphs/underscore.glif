@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore" format="2">
+  <advance width="558"/>
+  <unicode hex="005F"/>
+  <outline>
+    <contour>
+      <point x="77" y="-151" type="line" smooth="yes"/>
+      <point x="69" y="-151"/>
+      <point x="54" y="-145"/>
+      <point x="43" y="-135"/>
+      <point x="36" y="-121"/>
+      <point x="36" y="-105"/>
+      <point x="43" y="-91"/>
+      <point x="54" y="-81"/>
+      <point x="69" y="-75"/>
+      <point x="77" y="-75" type="qcurve" smooth="yes"/>
+      <point x="481" y="-75" type="line" smooth="yes"/>
+      <point x="489" y="-75"/>
+      <point x="504" y="-81"/>
+      <point x="515" y="-91"/>
+      <point x="522" y="-105"/>
+      <point x="522" y="-121"/>
+      <point x="515" y="-135"/>
+      <point x="504" y="-145"/>
+      <point x="489" y="-151"/>
+      <point x="481" y="-151" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

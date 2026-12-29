@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="640"/>
+  <unicode hex="0126"/>
+  <outline>
+    <contour>
+      <point x="117" y="0" type="line"/>
+      <point x="117" y="76" type="line"/>
+      <point x="165" y="76" type="line"/>
+      <point x="165" y="278" type="line"/>
+      <point x="57" y="278" type="line" smooth="yes"/>
+      <point x="46" y="278"/>
+      <point x="29" y="294"/>
+      <point x="29" y="318"/>
+      <point x="46" y="334"/>
+      <point x="57" y="334" type="qcurve" smooth="yes"/>
+      <point x="165" y="334" type="line"/>
+      <point x="165" y="622" type="line"/>
+      <point x="117" y="622" type="line"/>
+      <point x="117" y="703" type="line"/>
+      <point x="328" y="703" type="line"/>
+      <point x="328" y="622" type="line"/>
+      <point x="285" y="622" type="line"/>
+      <point x="285" y="421" type="line"/>
+      <point x="443" y="421" type="line"/>
+      <point x="443" y="622" type="line"/>
+      <point x="400" y="622" type="line"/>
+      <point x="400" y="703" type="line"/>
+      <point x="611" y="703" type="line"/>
+      <point x="611" y="622" type="line"/>
+      <point x="563" y="622" type="line"/>
+      <point x="563" y="76" type="line"/>
+      <point x="611" y="76" type="line"/>
+      <point x="611" y="0" type="line"/>
+      <point x="400" y="0" type="line"/>
+      <point x="400" y="76" type="line"/>
+      <point x="443" y="76" type="line"/>
+      <point x="443" y="278" type="line"/>
+      <point x="367" y="278" type="line"/>
+      <point x="364" y="275" type="line"/>
+      <point x="362" y="278" type="line"/>
+      <point x="285" y="278" type="line"/>
+      <point x="285" y="76" type="line"/>
+      <point x="328" y="76" type="line"/>
+      <point x="328" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

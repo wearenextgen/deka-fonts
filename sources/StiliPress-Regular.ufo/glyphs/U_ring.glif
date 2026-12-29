@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uring" format="2">
+  <advance width="496"/>
+  <unicode hex="016E"/>
+  <outline>
+    <contour>
+      <point x="19" y="703" type="line"/>
+      <point x="200" y="703" type="line"/>
+      <point x="200" y="205" type="line" smooth="yes"/>
+      <point x="200" y="146"/>
+      <point x="296" y="146"/>
+      <point x="296" y="205" type="qcurve" smooth="yes"/>
+      <point x="296" y="703" type="line"/>
+      <point x="477" y="703" type="line"/>
+      <point x="477" y="198" type="line" smooth="yes"/>
+      <point x="477" y="149"/>
+      <point x="438" y="74"/>
+      <point x="373" y="25"/>
+      <point x="291" y="0"/>
+      <point x="205" y="0"/>
+      <point x="123" y="25"/>
+      <point x="58" y="74"/>
+      <point x="19" y="149"/>
+      <point x="19" y="198" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="167" y="882"/>
+      <point x="209" y="924"/>
+      <point x="287" y="924"/>
+      <point x="330" y="882"/>
+      <point x="330" y="803"/>
+      <point x="287" y="761"/>
+      <point x="209" y="761"/>
+      <point x="167" y="803"/>
+    </contour>
+    <contour>
+      <point x="204" y="819"/>
+      <point x="224" y="798"/>
+      <point x="272" y="798"/>
+      <point x="293" y="819"/>
+      <point x="293" y="866"/>
+      <point x="272" y="887"/>
+      <point x="224" y="887"/>
+      <point x="204" y="866"/>
+    </contour>
+  </outline>
+</glyph>

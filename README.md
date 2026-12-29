@@ -1,0 +1,53 @@
+# Δέκα · Greek and English display fonts
+
+Δώδεκα οικογένειες για ελληνικούς και αγγλικούς τίτλους. Κάθε γραμματοσειρά υποστηρίζει μονοτονικά ελληνικά, τόνους, διαλυτικά και τελικό σίγμα.
+
+Design direction by Georgia Alexia Tsiranidi at Next Gen Creative Systems.
+
+Deka brings ten playful display families and two editorial companions together in 15 static styles. Each style supports English and modern monotonic Greek. Polytonic Greek is outside this collection.
+
+![The twelve font families setting Greek and English side by side](documentation/specimen.jpg)
+
+## Choose a family
+
+| Family name | Greek | English |
+|---|---|---|
+| Neraida Parade | Μια φορά κι έναν καιρό | Once upon a time |
+| Tremoula Jelly | Τρέμει το ζελέ | Jelly on a plate |
+| Rima Topsy | Ρίμες στο χαρτί | Nursery rhymes |
+| Matinee Kefi | Θερινό σινεμά | Open-air cinema |
+| Outpost Pindos | Ψηλά στην Πίνδο | High in the mountains |
+| Pitsilia Club | Παιχνίδια στη βροχή | Playing in the rain |
+| Kerasaki Dot | Γλυκό κεράσι | Sweet cherry |
+| Daphne Ribbon | Δάφνη και μέλι | Laurel and honey |
+| Lemonaki Soft | Λεμονάδα | Lemonade |
+| Tram Glyfada | Τραμ για Γλυφάδα | Tram to Glyfada |
+| Stili Press | ΑΘΗΝΑ ΣΗΜΕΡΑ | ATHENS TODAY |
+| Plaka Massive | ΝΕΑ ΕΠΟΧΗ | NEW ERA |
+
+[Desktop TTFs](fonts/ttf) and [web WOFF2s](fonts/woff2) are grouped by family. Lemonaki Soft has Light, Regular, Bold and Italic. Each other family has a single Regular style. Use normal kerning and leave vertical space for accented capitals.
+
+## Design and sources
+
+Next Gen Creative Systems developed Deka with AI assistance. OpenAI Codex helped design and revise letterforms, write the vector construction and build scripts, and test the results. OpenAI ImageGen produced alphabet studies for Tremoula Jelly, Pitsilia Club, Stili Press and Plaka Massive. A further study provided the basis for lowercase Greek gamma across the collection. Selected shapes from those studies were traced, edited and incorporated into the vector drawings in [generated.py](sources/generated.py).
+
+The [sources](sources) directory contains the Python design masters, OpenType feature generation, editable UFO 3 projects and the Fontmake compiler script.
+
+## Build
+
+Run the following from the project root using Python 3.14 and Bash.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+bash sources/build.sh
+```
+
+The standard build regenerates the UFOs from the Python drawings, replacing existing UFO edits. To compile changes made directly to the UFOs, use `bash sources/build.sh --from-ufo`. The output goes to [fonts](fonts).
+
+## Feedback and licensing
+
+Open an issue with the family, style, text, application and screenshot if you spot a problem. Contributors can use the same format to propose changes. [Next Gen Creative Systems](https://wearenextgen.io/) maintains this project.
+
+All twelve families, including future styles, use the [SIL Open Font License 1.1](OFL.txt). Keep the copyright and license with redistributed font files. See [AUTHORS.txt](AUTHORS.txt) and [CONTRIBUTORS.txt](CONTRIBUTORS.txt).

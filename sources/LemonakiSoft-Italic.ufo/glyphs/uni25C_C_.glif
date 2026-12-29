@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni25CC" format="2">
+  <advance width="590"/>
+  <unicode hex="25CC"/>
+  <outline>
+    <contour>
+      <point x="496.0" y="296.0"/>
+      <point x="544.0" y="296.0"/>
+      <point x="544.0" y="248.0"/>
+      <point x="496.0" y="248.0"/>
+    </contour>
+    <contour>
+      <point x="474.0" y="394.0"/>
+      <point x="522.0" y="394.0"/>
+      <point x="522.0" y="346.0"/>
+      <point x="474.0" y="346.0"/>
+    </contour>
+    <contour>
+      <point x="411.0" y="472.0"/>
+      <point x="459.0" y="472.0"/>
+      <point x="459.0" y="424.0"/>
+      <point x="411.0" y="424.0"/>
+    </contour>
+    <contour>
+      <point x="321.0" y="515.0"/>
+      <point x="369.0" y="515.0"/>
+      <point x="369.0" y="467.0"/>
+      <point x="321.0" y="467.0"/>
+    </contour>
+    <contour>
+      <point x="221.0" y="515.0"/>
+      <point x="269.0" y="515.0"/>
+      <point x="269.0" y="467.0"/>
+      <point x="221.0" y="467.0"/>
+    </contour>
+    <contour>
+      <point x="131.0" y="472.0"/>
+      <point x="179.0" y="472.0"/>
+      <point x="179.0" y="424.0"/>
+      <point x="131.0" y="424.0"/>
+    </contour>
+    <contour>
+      <point x="68.0" y="394.0"/>
+      <point x="116.0" y="394.0"/>
+      <point x="116.0" y="346.0"/>
+      <point x="68.0" y="346.0"/>
+    </contour>
+    <contour>
+      <point x="46.0" y="296.0"/>
+      <point x="94.0" y="296.0"/>
+      <point x="94.0" y="248.0"/>
+      <point x="46.0" y="248.0"/>
+    </contour>
+    <contour>
+      <point x="68.0" y="198.0"/>
+      <point x="116.0" y="198.0"/>
+      <point x="116.0" y="150.0"/>
+      <point x="68.0" y="150.0"/>
+    </contour>
+    <contour>
+      <point x="131.0" y="120.0"/>
+      <point x="179.0" y="120.0"/>
+      <point x="179.0" y="72.0"/>
+      <point x="131.0" y="72.0"/>
+    </contour>
+    <contour>
+      <point x="221.0" y="77.0"/>
+      <point x="269.0" y="77.0"/>
+      <point x="269.0" y="29.0"/>
+      <point x="221.0" y="29.0"/>
+    </contour>
+    <contour>
+      <point x="321.0" y="77.0"/>
+      <point x="369.0" y="77.0"/>
+      <point x="369.0" y="29.0"/>
+      <point x="321.0" y="29.0"/>
+    </contour>
+    <contour>
+      <point x="411.0" y="120.0"/>
+      <point x="459.0" y="120.0"/>
+      <point x="459.0" y="72.0"/>
+      <point x="411.0" y="72.0"/>
+    </contour>
+    <contour>
+      <point x="474.0" y="198.0"/>
+      <point x="522.0" y="198.0"/>
+      <point x="522.0" y="150.0"/>
+      <point x="474.0" y="150.0"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idieresis" format="2">
+  <advance width="330"/>
+  <unicode hex="00EF"/>
+  <outline>
+    <contour>
+      <point x="137" y="476" type="line" smooth="yes"/>
+      <point x="137" y="487"/>
+      <point x="153" y="502"/>
+      <point x="177" y="502"/>
+      <point x="193" y="487"/>
+      <point x="193" y="476" type="qcurve" smooth="yes"/>
+      <point x="193" y="0" type="line" smooth="yes"/>
+      <point x="193" y="-11"/>
+      <point x="177" y="-26"/>
+      <point x="153" y="-26"/>
+      <point x="137" y="-11"/>
+      <point x="137" y="0" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="42" y="642"/>
+      <point x="124" y="642"/>
+      <point x="124" y="560"/>
+      <point x="42" y="560"/>
+    </contour>
+    <contour>
+      <point x="206" y="642"/>
+      <point x="288" y="642"/>
+      <point x="288" y="560"/>
+      <point x="206" y="560"/>
+    </contour>
+  </outline>
+</glyph>

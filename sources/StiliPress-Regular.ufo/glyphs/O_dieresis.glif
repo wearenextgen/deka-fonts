@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Odieresis" format="2">
+  <advance width="500"/>
+  <unicode hex="00D6"/>
+  <outline>
+    <contour>
+      <point x="19" y="201" type="qcurve" smooth="yes"/>
+      <point x="19" y="500" type="line" smooth="yes"/>
+      <point x="19" y="552"/>
+      <point x="58" y="631"/>
+      <point x="124" y="684"/>
+      <point x="206" y="710"/>
+      <point x="294" y="710"/>
+      <point x="376" y="684"/>
+      <point x="442" y="631"/>
+      <point x="481" y="552"/>
+      <point x="481" y="500" type="qcurve" smooth="yes"/>
+      <point x="481" y="201" type="line" smooth="yes"/>
+      <point x="481" y="149"/>
+      <point x="442" y="71"/>
+      <point x="376" y="18"/>
+      <point x="294" y="-8"/>
+      <point x="206" y="-8"/>
+      <point x="124" y="18"/>
+      <point x="58" y="71"/>
+      <point x="19" y="149"/>
+    </contour>
+    <contour>
+      <point x="201" y="186" type="line" smooth="yes"/>
+      <point x="201" y="138"/>
+      <point x="299" y="138"/>
+      <point x="299" y="186" type="qcurve" smooth="yes"/>
+      <point x="299" y="514" type="line" smooth="yes"/>
+      <point x="299" y="563"/>
+      <point x="201" y="563"/>
+      <point x="201" y="514" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="127" y="850"/>
+      <point x="209" y="850"/>
+      <point x="209" y="768"/>
+      <point x="127" y="768"/>
+    </contour>
+    <contour>
+      <point x="291" y="850"/>
+      <point x="373" y="850"/>
+      <point x="373" y="768"/>
+      <point x="291" y="768"/>
+    </contour>
+  </outline>
+</glyph>

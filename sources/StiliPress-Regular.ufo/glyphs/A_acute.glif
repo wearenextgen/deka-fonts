@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aacute" format="2">
+  <advance width="512"/>
+  <unicode hex="00C1"/>
+  <outline>
+    <contour>
+      <point x="19" y="0" type="line"/>
+      <point x="125" y="703" type="line"/>
+      <point x="383" y="703" type="line"/>
+      <point x="493" y="0" type="line"/>
+      <point x="309" y="0" type="line"/>
+      <point x="300" y="129" type="line"/>
+      <point x="204" y="129" type="line"/>
+      <point x="189" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="262" y="782" type="line"/>
+      <point x="257" y="775"/>
+      <point x="244" y="765"/>
+      <point x="228" y="760"/>
+      <point x="211" y="763"/>
+      <point x="196" y="771"/>
+      <point x="186" y="785"/>
+      <point x="182" y="801"/>
+      <point x="184" y="818"/>
+      <point x="188" y="825" type="qcurve" smooth="yes"/>
+      <point x="250" y="931" type="line"/>
+      <point x="255" y="938"/>
+      <point x="268" y="948"/>
+      <point x="284" y="953"/>
+      <point x="301" y="950"/>
+      <point x="316" y="942"/>
+      <point x="326" y="928"/>
+      <point x="330" y="912"/>
+      <point x="328" y="895"/>
+      <point x="324" y="888" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="215" y="268" type="line"/>
+      <point x="286" y="268" type="line"/>
+      <point x="252" y="555" type="line"/>
+    </contour>
+  </outline>
+</glyph>

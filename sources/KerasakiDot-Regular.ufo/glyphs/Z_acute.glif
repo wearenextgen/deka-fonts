@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zacute" format="2">
+  <advance width="575"/>
+  <unicode hex="0179"/>
+  <outline>
+    <contour>
+      <point x="70" y="650" type="line" smooth="yes"/>
+      <point x="59" y="650"/>
+      <point x="42" y="666"/>
+      <point x="42" y="688"/>
+      <point x="59" y="703"/>
+      <point x="70" y="703" type="qcurve" smooth="yes"/>
+      <point x="494" y="703" type="line" smooth="yes"/>
+      <point x="506" y="703"/>
+      <point x="522" y="688"/>
+      <point x="522" y="677" type="qcurve" smooth="yes"/>
+      <point x="522" y="669"/>
+      <point x="518" y="663" type="qcurve" smooth="yes"/>
+      <point x="120" y="53" type="line"/>
+      <point x="505" y="53" type="line" smooth="yes"/>
+      <point x="516" y="53"/>
+      <point x="533" y="37"/>
+      <point x="533" y="15"/>
+      <point x="516" y="0"/>
+      <point x="505" y="0" type="qcurve" smooth="yes"/>
+      <point x="70" y="0" type="line" smooth="yes"/>
+      <point x="62" y="0"/>
+      <point x="56" y="4" type="qcurve" smooth="yes"/>
+      <point x="46" y="10"/>
+      <point x="40" y="31"/>
+      <point x="46" y="40" type="qcurve" smooth="yes"/>
+      <point x="444" y="650" type="line"/>
+    </contour>
+    <contour>
+      <point x="276" y="772" type="line" smooth="yes"/>
+      <point x="271" y="764"/>
+      <point x="253" y="759"/>
+      <point x="237" y="769"/>
+      <point x="232" y="787"/>
+      <point x="237" y="795" type="qcurve" smooth="yes"/>
+      <point x="299" y="901" type="line" smooth="yes"/>
+      <point x="304" y="909"/>
+      <point x="322" y="913"/>
+      <point x="338" y="904"/>
+      <point x="343" y="886"/>
+      <point x="338" y="878" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

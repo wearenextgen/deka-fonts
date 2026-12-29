@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance width="264"/>
+  <unicode hex="00AF"/>
+  <outline>
+    <contour>
+      <point x="55" y="690" type="line" smooth="yes"/>
+      <point x="45" y="690"/>
+      <point x="30" y="705"/>
+      <point x="30" y="725"/>
+      <point x="45" y="740"/>
+      <point x="55" y="740" type="qcurve" smooth="yes"/>
+      <point x="209" y="740" type="line" smooth="yes"/>
+      <point x="219" y="740"/>
+      <point x="234" y="725"/>
+      <point x="234" y="705"/>
+      <point x="219" y="690"/>
+      <point x="209" y="690" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

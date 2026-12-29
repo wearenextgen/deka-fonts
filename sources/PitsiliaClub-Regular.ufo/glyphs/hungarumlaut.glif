@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlaut" format="2">
+  <advance width="275"/>
+  <unicode hex="02DD"/>
+  <outline>
+    <contour>
+      <point x="96" y="695" type="line" smooth="yes"/>
+      <point x="92" y="687"/>
+      <point x="79" y="677"/>
+      <point x="63" y="672"/>
+      <point x="46" y="674"/>
+      <point x="31" y="682"/>
+      <point x="21" y="695"/>
+      <point x="16" y="711"/>
+      <point x="18" y="728"/>
+      <point x="22" y="735" type="qcurve" smooth="yes"/>
+      <point x="74" y="830" type="line" smooth="yes"/>
+      <point x="78" y="838"/>
+      <point x="91" y="848"/>
+      <point x="107" y="853"/>
+      <point x="124" y="851"/>
+      <point x="139" y="843"/>
+      <point x="149" y="830"/>
+      <point x="154" y="814"/>
+      <point x="152" y="797"/>
+      <point x="148" y="790" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="201" y="695" type="line" smooth="yes"/>
+      <point x="197" y="687"/>
+      <point x="184" y="677"/>
+      <point x="168" y="672"/>
+      <point x="151" y="674"/>
+      <point x="136" y="682"/>
+      <point x="126" y="695"/>
+      <point x="121" y="711"/>
+      <point x="123" y="728"/>
+      <point x="127" y="735" type="qcurve" smooth="yes"/>
+      <point x="179" y="830" type="line" smooth="yes"/>
+      <point x="183" y="838"/>
+      <point x="196" y="848"/>
+      <point x="212" y="853"/>
+      <point x="229" y="851"/>
+      <point x="244" y="843"/>
+      <point x="254" y="830"/>
+      <point x="259" y="814"/>
+      <point x="257" y="797"/>
+      <point x="253" y="790" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

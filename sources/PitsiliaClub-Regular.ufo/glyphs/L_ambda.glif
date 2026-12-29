@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lambda" format="2">
+  <advance width="813"/>
+  <unicode hex="039B"/>
+  <outline>
+    <contour>
+      <point x="246" y="59" type="line" smooth="yes"/>
+      <point x="242" y="49"/>
+      <point x="231" y="31"/>
+      <point x="216" y="15"/>
+      <point x="198" y="2"/>
+      <point x="177" y="-8"/>
+      <point x="155" y="-14"/>
+      <point x="132" y="-15"/>
+      <point x="109" y="-13"/>
+      <point x="87" y="-7"/>
+      <point x="67" y="3"/>
+      <point x="49" y="17"/>
+      <point x="34" y="33"/>
+      <point x="24" y="52"/>
+      <point x="17" y="72"/>
+      <point x="15" y="93"/>
+      <point x="18" y="114"/>
+      <point x="22" y="124" type="qcurve" smooth="yes"/>
+      <point x="204" y="641" type="line" smooth="yes"/>
+      <point x="208" y="651"/>
+      <point x="219" y="669"/>
+      <point x="234" y="685"/>
+      <point x="252" y="698"/>
+      <point x="273" y="708"/>
+      <point x="295" y="714"/>
+      <point x="318" y="716"/>
+      <point x="341" y="713"/>
+      <point x="352" y="710" type="qcurve" smooth="yes"/>
+      <point x="393" y="698"/>
+      <point x="416" y="666" type="qcurve" smooth="yes"/>
+      <point x="779" y="148" type="line" smooth="yes"/>
+      <point x="785" y="139"/>
+      <point x="793" y="120"/>
+      <point x="797" y="99"/>
+      <point x="797" y="78"/>
+      <point x="792" y="58"/>
+      <point x="782" y="39"/>
+      <point x="769" y="22"/>
+      <point x="752" y="7"/>
+      <point x="733" y="-4"/>
+      <point x="711" y="-12"/>
+      <point x="688" y="-15"/>
+      <point x="665" y="-15"/>
+      <point x="642" y="-10"/>
+      <point x="621" y="-2"/>
+      <point x="602" y="10"/>
+      <point x="586" y="26"/>
+      <point x="580" y="34" type="qcurve" smooth="yes"/>
+      <point x="352" y="360" type="line"/>
+    </contour>
+  </outline>
+</glyph>

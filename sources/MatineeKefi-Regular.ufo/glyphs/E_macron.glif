@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emacron" format="2">
+  <advance width="559"/>
+  <unicode hex="0112"/>
+  <outline>
+    <contour>
+      <point x="119" y="678" type="line"/>
+      <point x="535" y="658" type="line"/>
+      <point x="516" y="529" type="line"/>
+      <point x="280" y="531" type="line"/>
+      <point x="263" y="398" type="line"/>
+      <point x="471" y="413" type="line"/>
+      <point x="453" y="269" type="line"/>
+      <point x="246" y="272" type="line"/>
+      <point x="238" y="144" type="line"/>
+      <point x="489" y="173" type="line"/>
+      <point x="461" y="12" type="line"/>
+      <point x="24" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="203" y="736" type="line" smooth="yes"/>
+      <point x="194" y="736"/>
+      <point x="178" y="743"/>
+      <point x="166" y="755"/>
+      <point x="160" y="770"/>
+      <point x="160" y="787"/>
+      <point x="166" y="803"/>
+      <point x="178" y="815"/>
+      <point x="194" y="821"/>
+      <point x="203" y="821" type="qcurve" smooth="yes"/>
+      <point x="357" y="821" type="line" smooth="yes"/>
+      <point x="365" y="821"/>
+      <point x="381" y="815"/>
+      <point x="393" y="803"/>
+      <point x="399" y="787"/>
+      <point x="399" y="770"/>
+      <point x="393" y="755"/>
+      <point x="381" y="743"/>
+      <point x="365" y="736"/>
+      <point x="357" y="736" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

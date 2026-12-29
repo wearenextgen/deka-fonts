@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wgrave" format="2">
+  <advance width="904"/>
+  <unicode hex="1E81"/>
+  <outline>
+    <contour>
+      <point x="24" y="486" type="line"/>
+      <point x="203" y="499" type="line"/>
+      <point x="236" y="257" type="line"/>
+      <point x="350" y="400" type="line"/>
+      <point x="514" y="383" type="line"/>
+      <point x="561" y="253" type="line"/>
+      <point x="714" y="519" type="line"/>
+      <point x="880" y="467" type="line"/>
+      <point x="624" y="22" type="line"/>
+      <point x="454" y="31" type="line"/>
+      <point x="395" y="195" type="line"/>
+      <point x="251" y="14" type="line"/>
+      <point x="84" y="41" type="line"/>
+    </contour>
+    <contour>
+      <point x="520" y="640" type="line" smooth="yes"/>
+      <point x="524" y="633"/>
+      <point x="526" y="616"/>
+      <point x="522" y="600"/>
+      <point x="512" y="587"/>
+      <point x="497" y="578"/>
+      <point x="480" y="576"/>
+      <point x="464" y="580"/>
+      <point x="451" y="590"/>
+      <point x="446" y="598" type="qcurve" smooth="yes"/>
+      <point x="384" y="704" type="line" smooth="yes"/>
+      <point x="380" y="711"/>
+      <point x="378" y="728"/>
+      <point x="382" y="744"/>
+      <point x="392" y="757"/>
+      <point x="407" y="766"/>
+      <point x="424" y="768"/>
+      <point x="440" y="764"/>
+      <point x="453" y="754"/>
+      <point x="458" y="746" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

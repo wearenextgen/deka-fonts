@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Epsilon" format="2">
+  <advance width="433"/>
+  <unicode hex="0395"/>
+  <outline>
+    <contour>
+      <point x="397" y="703" type="line"/>
+      <point x="397" y="617" type="line"/>
+      <point x="172" y="617" type="line"/>
+      <point x="172" y="411" type="line"/>
+      <point x="348" y="411" type="line"/>
+      <point x="348" y="325" type="line"/>
+      <point x="182" y="325" type="line"/>
+      <point x="172" y="318" type="line"/>
+      <point x="172" y="86" type="line"/>
+      <point x="404" y="86" type="line"/>
+      <point x="404" y="0" type="line"/>
+      <point x="111" y="0" type="line"/>
+      <point x="49" y="43" type="line"/>
+      <point x="49" y="318" type="line"/>
+      <point x="29" y="331" type="line"/>
+      <point x="49" y="344" type="line"/>
+      <point x="49" y="660" type="line"/>
+      <point x="111" y="703" type="line"/>
+    </contour>
+  </outline>
+</glyph>

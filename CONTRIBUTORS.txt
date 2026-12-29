@@ -1,0 +1,2 @@
+# Human contributors to Deka, including design direction and review.
+Georgia Alexia Tsiranidi <info@wearenextgen.io>
