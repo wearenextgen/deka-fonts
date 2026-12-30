@@ -48,6 +48,10 @@ The standard build regenerates the UFOs from the Python drawings, replacing exis
 
 The compile step builds additional accented forms from each font’s own drawings and refines the TrueType curves. Keep the Python modules alongside the UFOs. Release 1.123 refines the joins, counter shapes and accent spacing across the collection. See [the review notes](documentation/review-1.123.md). [Web coverage notes](documentation/web-coverage.md) list the differences between the full web fonts and estimated Google Fonts subsets.
 
+## Release 1.124
+
+The 15 styles now use punctuation drawn for their own weight and terminals. The Greek accents and directional quotation marks have been revised. The build applies the editable TrueType finishing steps in [marks124.py](sources/marks124.py) after the base drawings. Each [fit table](sources/fit) contains left classes, right classes and a signed advance adjustment matrix in design units. The generated binaries are the release masters. See the [checks](documentation/review-1.124.md).
+
 ## Feedback and licensing
 
 Open an issue with the family, style, text, application and screenshot if you spot a problem. Contributors can use the same format to propose changes. [Next Gen Creative Systems](https://wearenextgen.io/) maintains this project.

@@ -64,6 +64,9 @@ for p in sorted(Path('sources').glob('*.ufo')):
  outline122.refine(f)
  for module in (soft123, bold123, serif123, spacing123):
   module.refine(f)
+ import marks124, json
+ marks124.change(f)
+ marks124.apply_fit(f,json.loads((Path('sources/fit')/(p.stem+'.json')).read_text()))
  f.save(dest)
  web=Path('fonts/woff2')/family;web.mkdir(exist_ok=True,parents=True)
  f.flavor='woff2';f.save(web/(p.stem+'.woff2'))

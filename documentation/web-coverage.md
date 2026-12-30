@@ -1,4 +1,4 @@
-# Deka 1.123 web coverage
+# Deka 1.124 web coverage
 
 All 15 TTFs and 15 full WOFF2 files include the characters below. The distributed CSS loads each complete web font without a unicode-range filter.
 
