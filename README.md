@@ -1,10 +1,10 @@
-# Δέκα · Greek and English display fonts
+# Δώδεκα · Greek and English display fonts
 
-Δώδεκα οικογένειες για ελληνικούς και αγγλικούς τίτλους. Κάθε γραμματοσειρά υποστηρίζει μονοτονικά ελληνικά, τόνους, διαλυτικά και τελικό σίγμα.
+Δώδεκα οικογένειες για ελληνικούς και αγγλικούς τίτλους. Κάθε γραμματοσειρά υποστηρίζει μονοτονικά και πολυτονικά ελληνικά.
 
 Design direction by Georgia Alexia Tsiranidi at Next Gen Creative Systems.
 
-Deka brings ten playful display families and two editorial companions together in 15 static styles. Each style supports English and modern monotonic Greek. Polytonic Greek is outside this collection.
+Dodeka brings ten playful display families and two editorial companions together in 15 static styles. Each style supports English, monotonic Greek and polytonic Greek.
 
 ![The twelve font families setting Greek and English side by side](documentation/specimen.jpg)
 
@@ -29,7 +29,7 @@ Deka brings ten playful display families and two editorial companions together i
 
 ## Design and sources
 
-Next Gen Creative Systems developed Deka with AI assistance. OpenAI Codex helped design and revise letterforms, write the vector construction and build scripts, and test the results. OpenAI ImageGen produced alphabet studies for Tremoula Jelly, Pitsilia Club, Stili Press and Plaka Massive. A further study provided the basis for lowercase Greek gamma across the collection. Selected shapes from those studies were traced, edited and incorporated into the vector drawings in [generated.py](sources/generated.py).
+Next Gen Creative Systems developed Dodeka with AI assistance. OpenAI Codex helped design and revise letterforms, write the vector construction and build scripts, and test the results. OpenAI ImageGen produced alphabet studies for Tremoula Jelly, Pitsilia Club, Stili Press and Plaka Massive. A further study provided the basis for lowercase Greek gamma across the collection. Selected shapes from those studies were traced, edited and incorporated into the vector drawings in [generated.py](sources/generated.py).
 
 The [sources](sources) directory contains the Python design masters, OpenType feature generation, editable UFO 3 projects and the Fontmake compiler script.
 
@@ -47,6 +47,10 @@ bash sources/build.sh
 The standard build regenerates the UFOs from the Python drawings, replacing existing UFO edits. To compile changes made directly to the UFOs, use `bash sources/build.sh --from-ufo`. The output goes to [fonts](fonts).
 
 The compile step builds additional accented forms from each font’s own drawings and refines the TrueType curves. Keep the Python modules alongside the UFOs. Release 1.123 refines the joins, counter shapes and accent spacing across the collection. See [the review notes](documentation/review-1.123.md). [Web coverage notes](documentation/web-coverage.md) list the differences between the full web fonts and estimated Google Fonts subsets.
+
+## Release 1.125
+
+All 15 styles now include polytonic Greek. Try **φῶς**, **Ἐπιμέλεια καὶ σχεδίασις** and **τῇ** in the [desktop](fonts/ttf) or [web](fonts/woff2) fonts. The new [polytonic source](sources/polytonic.py) runs after the 1.124 finishing and spacing steps. Keep this module when rebuilding from the UFOs. See [the review notes](documentation/review-1.125.md) for the coverage and test results.
 
 ## Release 1.124
 

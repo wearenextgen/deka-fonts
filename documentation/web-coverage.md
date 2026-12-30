@@ -1,8 +1,8 @@
-# Deka 1.124 web coverage
+# Dodeka 1.125 web coverage
 
 All 15 TTFs and 15 full WOFF2 files include the characters below. The distributed CSS loads each complete web font without a unicode-range filter.
 
-The offline Google Fonts profile estimates that these 17 code points fall outside its automatic web subsets. These are candidates for review during onboarding. Language coverage should stay accurate when assigning subsets. No unrelated scripts are declared.
+The offline Fontspector Google Fonts profile estimates that these 17 code points fall outside its automatic web subsets. These are candidates for review during onboarding. Language coverage should stay accurate when assigning subsets. No unrelated scripts are declared.
 
 |Unicode|Character name|
 |---|---|

@@ -67,6 +67,9 @@ for p in sorted(Path('sources').glob('*.ufo')):
  import marks124, json
  marks124.change(f)
  marks124.apply_fit(f,json.loads((Path('sources/fit')/(p.stem+'.json')).read_text()))
+ # Finish against the same 1.124 master used by the prior production step.
+ import polytonic
+ polytonic.upgrade(f, version='1.125')
  f.save(dest)
  web=Path('fonts/woff2')/family;web.mkdir(exist_ok=True,parents=True)
  f.flavor='woff2';f.save(web/(p.stem+'.woff2'))
